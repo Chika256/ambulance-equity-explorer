@@ -1,0 +1,26 @@
+/// One row per month, from April 2018 to November 2026.
+table Calendar
+	lineageTag: 5c2cbfbd-29a0-46a4-a6b6-dbe07030c48f
+	dataCategory: Time
+
+	column Month
+		dataType: dateTime
+		isKey
+		formatString: mmm yyyy
+		lineageTag: 0add9b29-8b00-4783-ac21-40f780d185e5
+		summarizeBy: none
+		sourceColumn: Month
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    MonthsSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/monthly_response.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    MonthsHeaders = Table.PromoteHeaders(MonthsSource, [PromoteAllScalars=true]),
+				    MonthsColumns = Table.SelectColumns(MonthsHeaders, {"month"}),
+				    Months = Table.TransformColumnTypes(MonthsColumns, {{"month", type date}}, "en-GB"),
+				    Unique = Table.Distinct(Months),
+				    Renamed = Table.RenameColumns(Unique, {{"month", "Month"}})
+				in
+				    Renamed
+

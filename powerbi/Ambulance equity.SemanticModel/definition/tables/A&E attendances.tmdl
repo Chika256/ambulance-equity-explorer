@@ -1,0 +1,86 @@
+/// Share of A&E visits by recorded ethnic group and, separately, by main problem. The two cannot be combined.
+table 'A&E attendances'
+	lineageTag: 8d1f5de0-656a-4869-8fa4-8c66860e1081
+
+	/// Share of visits with this recorded ethnic group.
+	measure 'Ethnic group share' =
+			IF (
+			    HASONEVALUE ( 'A&E attendances'[area] ),
+			    CALCULATE ( SUM ( 'A&E attendances'[share] ), KEEPFILTERS ( 'A&E attendances'[breakdown] = "Ethnicity" ) )
+			)
+		formatString: 0.0%
+		lineageTag: 8a41059a-d926-4795-b9f6-6e107221b74f
+
+	/// Not stated and unknown together.
+	measure 'No ethnic group recorded' = CALCULATE ( [Ethnic group share], KEEPFILTERS ( 'A&E attendances'[category] IN { "Not Stated", "Unknown" } ) )
+		formatString: 0.0%
+		lineageTag: 7571029e-120f-4cd8-9cc5-9461816860ff
+
+	/// Share of visits with this main problem.
+	measure 'Main problem share' =
+			IF (
+			    HASONEVALUE ( 'A&E attendances'[area] ),
+			    CALCULATE ( SUM ( 'A&E attendances'[share] ), KEEPFILTERS ( 'A&E attendances'[breakdown] = "Chief Complaint" ) )
+			)
+		formatString: 0.0%
+		lineageTag: 64591334-406a-4f90-a6fb-e5ea1397be00
+
+	/// A&E visits in 12 months. Visits, not people.
+	measure Visits = IF ( HASONEVALUE ( 'A&E attendances'[area] ), MAX ( 'A&E attendances'[attendances] ) )
+		formatString: #,0
+		lineageTag: b931d995-faac-45dd-b594-4b80896046ac
+
+	/// Grey when nothing was recorded.
+	measure 'Category colour' = IF ( SELECTEDVALUE ( 'A&E attendances'[category] ) IN { "Not Stated", "Unknown" }, "#8A8A8A", "#257DE0" )
+		formatString: General
+		lineageTag: 307d5cdb-5941-4b3d-b956-81ae811bdbc8
+
+	/// Grey for England.
+	measure 'Area colour' = IF ( SELECTEDVALUE ( 'A&E attendances'[area] ) = "England", "#8A8A8A", "#257DE0" )
+		formatString: General
+		lineageTag: 8f21dbe0-fffd-43c0-ba73-6d9cc9e4d7f0
+
+	column breakdown
+		dataType: string
+		isHidden
+		lineageTag: 29f0185c-0b2e-4552-b76a-ad777382ee51
+		summarizeBy: none
+		sourceColumn: breakdown
+
+	column area
+		dataType: string
+		lineageTag: 78856fb0-c2d0-4ffb-b9a8-154217924f41
+		summarizeBy: none
+		sourceColumn: area
+
+	column category
+		dataType: string
+		lineageTag: 19c02a57-956a-4033-beb8-ea871a81d11e
+		summarizeBy: none
+		sourceColumn: category
+
+	column share
+		dataType: double
+		isHidden
+		lineageTag: 390032db-06b5-40dd-b969-1d131d466443
+		summarizeBy: none
+		sourceColumn: share
+
+	column attendances
+		dataType: int64
+		isHidden
+		lineageTag: 0f466957-f585-4251-bc93-1d8fc7d1b281
+		summarizeBy: none
+		sourceColumn: attendances
+
+	partition 'A&E attendances' = m
+		mode: import
+		source =
+				let
+				    SharesSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/ae_shares.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    SharesHeaders = Table.PromoteHeaders(SharesSource, [PromoteAllScalars=true]),
+				    SharesColumns = Table.SelectColumns(SharesHeaders, {"breakdown", "area", "category", "share", "attendances"}),
+				    Shares = Table.TransformColumnTypes(SharesColumns, {{"breakdown", type text}, {"area", type text}, {"category", type text}, {"share", type number}, {"attendances", Int64.Type}}, "en-GB")
+				in
+				    Shares
+

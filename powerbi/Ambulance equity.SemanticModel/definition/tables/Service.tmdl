@@ -1,0 +1,44 @@
+/// The 11 ambulance services, and one row for England.
+table Service
+	lineageTag: 596e3d0b-7912-46b3-99cc-e8c8bc82cc7e
+
+	/// Grey for England, blue for a service.
+	measure 'Bar colour' = IF ( SELECTEDVALUE ( Service[Kind] ) = "England", "#8A8A8A", "#257DE0" )
+		formatString: General
+		lineageTag: a1509754-107b-47a3-9fcd-fa1e4c20dd12
+
+	column 'Service code'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 234b8c99-68ef-4852-8375-93dcea00e47a
+		summarizeBy: none
+		sourceColumn: Service code
+
+	column Service
+		dataType: string
+		lineageTag: 128c8c5d-7fa9-4ad5-a0eb-10bec7ca4fe3
+		summarizeBy: none
+		sourceColumn: Service
+
+	column Kind
+		dataType: string
+		isHidden
+		lineageTag: ba83c026-a318-48bf-870b-765c4019e20a
+		summarizeBy: none
+		sourceColumn: Kind
+
+	partition Service = m
+		mode: import
+		source =
+				let
+				    ServicesSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="mapping/services.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    ServicesHeaders = Table.PromoteHeaders(ServicesSource, [PromoteAllScalars=true]),
+				    ServicesColumns = Table.SelectColumns(ServicesHeaders, {"service_code", "short_name"}),
+				    Services = Table.TransformColumnTypes(ServicesColumns, {{"service_code", type text}, {"short_name", type text}}, "en-GB"),
+				    Renamed = Table.RenameColumns(Services, {{"service_code", "Service code"}, {"short_name", "Service"}}),
+				    Labelled = Table.AddColumn(Renamed, "Kind", each "Service", type text),
+				    England = Table.InsertRows(Labelled, 0, {[#"Service code"="ENG", Service="England", Kind="England"]})
+				in
+				    England
+

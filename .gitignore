@@ -4,3 +4,6 @@ data/*
 __pycache__/
 .pytest_cache/
 .ruff_cache/
+
+# Power BI settings and cached data for one computer
+powerbi/**/.pbi/

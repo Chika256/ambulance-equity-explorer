@@ -1,0 +1,85 @@
+/// One figure per service area and characteristic.
+table 'Area profile'
+	lineageTag: 70ad334d-8e6f-46d0-ba41-4d48f8850ac1
+
+	/// The chosen characteristic of a service's area.
+	measure Characteristic =
+			IF (
+			    HASONEVALUE ( Service[Service code] ) && HASONEVALUE ( 'Area characteristic'[Key] ),
+			    SUM ( 'Area profile'[value] ) + SUM ( 'Area ethnicity'[share] )
+			)
+		lineageTag: 079c70f8-00ce-4b86-abde-b0b28a67af83
+
+		formatStringDefinition = SELECTEDVALUE ( 'Area characteristic'[Format], "0.0" )
+
+	/// The same characteristic for England as a whole.
+	measure 'England characteristic' = CALCULATE ( [Characteristic], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
+		lineageTag: 3ec189aa-a815-46ca-afcf-3c6a17e85b1c
+
+		formatStringDefinition = SELECTEDVALUE ( 'Area characteristic'[Format], "0.0" )
+
+	/// The chosen characteristic, without the England row.
+	measure 'Service characteristic' = IF ( SELECTEDVALUE ( Service[Kind] ) = "Service", [Characteristic] )
+		lineageTag: 37553d25-933b-4286-a408-c34a19f94011
+
+		formatStringDefinition = SELECTEDVALUE ( 'Area characteristic'[Format], "0.0" )
+
+	/// Heading for charts of the chosen characteristic.
+	measure 'Characteristic title' = SELECTEDVALUE ( 'Area characteristic'[Characteristic], "Choose one characteristic" )
+		formatString: General
+		lineageTag: 04953f9d-619c-45d6-8dab-79883db666b9
+
+	/// Share of people living in rural areas.
+	measure Rural = CALCULATE ( [Characteristic], REMOVEFILTERS ( 'Area characteristic' ), 'Area characteristic'[Key] = "share_rural" )
+		formatString: 0.0%
+		lineageTag: 61e9b15a-ad9e-46db-a13b-d5320a65d12e
+
+	/// Ambulance incidents for every 1,000 people in a year.
+	measure 'Incidents per 1,000' = CALCULATE ( [Characteristic], REMOVEFILTERS ( 'Area characteristic' ), 'Area characteristic'[Key] = "incidents_per_1000" )
+		formatString: 0.0
+		lineageTag: a73790db-cf5d-4496-bddf-3f9a40ada773
+
+	/// Average time to hand a patient over at hospital.
+	measure 'Handover (min)' = CALCULATE ( [Characteristic], REMOVEFILTERS ( 'Area characteristic' ), 'Area characteristic'[Key] = "handover_mean_min" )
+		formatString: 0.0
+		lineageTag: d4adb9cb-9026-4749-a71d-e6cf6f587b07
+
+	/// Explains the axes of the scatter chart.
+	measure 'Scatter note' = "Further right: more of """ & [Characteristic title] & """. Dashed lines: England figures, for comparison only."
+		formatString: General
+		lineageTag: e594de6c-5079-47e3-991f-99c9e5fccfd8
+
+	column service_code
+		dataType: string
+		isHidden
+		lineageTag: c2e81918-bd98-4fa0-a472-44a02d22f379
+		summarizeBy: none
+		sourceColumn: service_code
+
+	column measure
+		dataType: string
+		isHidden
+		lineageTag: 7ac2b061-3857-4c32-8da7-71b834ebe583
+		summarizeBy: none
+		sourceColumn: measure
+
+	column value
+		dataType: double
+		isHidden
+		lineageTag: f015b66d-0f4b-4b3d-a471-c87d163e9c40
+		summarizeBy: none
+		sourceColumn: value
+
+	partition 'Area profile' = m
+		mode: import
+		source =
+				let
+				    SummarySource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/service_summary.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    SummaryHeaders = Table.PromoteHeaders(SummarySource, [PromoteAllScalars=true]),
+				    SummaryColumns = Table.SelectColumns(SummaryHeaders, {"service_code", "imd_score", "share_most_deprived_fifth", "share_rural", "handover_mean_min", "incidents_per_1000"}),
+				    Summary = Table.TransformColumnTypes(SummaryColumns, {{"service_code", type text}, {"imd_score", type number}, {"share_most_deprived_fifth", type number}, {"share_rural", type number}, {"handover_mean_min", type number}, {"incidents_per_1000", type number}}, "en-GB"),
+				    Context = Table.UnpivotOtherColumns(Summary, {"service_code"}, "measure", "value"),
+				    Profile = Table.TransformColumnTypes(Context, {{"value", type number}})
+				in
+				    Profile
+

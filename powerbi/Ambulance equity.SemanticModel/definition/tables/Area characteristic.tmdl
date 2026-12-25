@@ -1,0 +1,52 @@
+/// What each service's area is like: deprivation, rurality, demand, handovers and census ethnic groups.
+table 'Area characteristic'
+	lineageTag: d49c59be-80c6-4d75-baff-3ebf9425813c
+
+	column Key
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 26c644b3-5126-419d-bcdd-24fc0c56053f
+		summarizeBy: none
+		sourceColumn: Key
+
+	column Characteristic
+		dataType: string
+		lineageTag: 130ab5b2-1340-4eed-ba72-a6ce73a3371e
+		summarizeBy: none
+		sourceColumn: Characteristic
+		sortByColumn: Order
+
+	column Format
+		dataType: string
+		isHidden
+		lineageTag: 3ddd9dc5-d4ad-45b2-8c86-97d960d65a8e
+		summarizeBy: none
+		sourceColumn: Format
+
+	column Order
+		dataType: int64
+		isHidden
+		lineageTag: cc69141d-a53c-44ac-ac6e-89ba058570f2
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Area characteristic' = m
+		mode: import
+		source =
+				let
+				    Rows = #table(type table [Key = text, Characteristic = text, Format = text, Order = Int64.Type], {
+				        {"share_most_deprived_fifth", "People in England's most deprived fifth of areas", "0.0%", 1},
+				        {"imd_score", "Deprivation score (higher is more deprived)", "#,0.0", 2},
+				        {"share_rural", "People in rural areas", "0.0%", 3},
+				        {"incidents_per_1000", "Ambulance incidents per 1,000 people", "#,0.0", 4},
+				        {"handover_mean_min", "Average hospital handover", "0.0 \m\i\n", 5},
+				        {"Asian, Asian British or Asian Welsh", "Asian, Asian British or Asian Welsh", "0.0%", 6},
+				        {"Black, Black British, Black Welsh, Caribbean or African", "Black, Black British, Black Welsh, Caribbean or African", "0.0%", 7},
+				        {"Mixed or Multiple ethnic groups", "Mixed or Multiple ethnic groups", "0.0%", 8},
+				        {"Other ethnic group", "Other ethnic group", "0.0%", 9},
+				        {"White", "White", "0.0%", 10}
+				    })
+				in
+				    Rows
+

@@ -1,0 +1,43 @@
+/// Clinical measures per service, with the number of patients behind each one.
+table 'Clinical results'
+	lineageTag: e72a005d-dbb0-4bd5-a863-a05bfe523635
+
+	column service_code
+		dataType: string
+		isHidden
+		lineageTag: 362cc873-cf12-4fc6-89fc-1a0e25f3ddfb
+		summarizeBy: none
+		sourceColumn: service_code
+
+	column measure
+		dataType: string
+		isHidden
+		lineageTag: 6a4cd24d-5551-4518-b9ee-d2349619e127
+		summarizeBy: none
+		sourceColumn: measure
+
+	column patients
+		dataType: int64
+		isHidden
+		lineageTag: 48b5c79f-3890-440c-b2da-4b472e6f7d27
+		summarizeBy: none
+		sourceColumn: patients
+
+	column value
+		dataType: double
+		isHidden
+		lineageTag: 0889e0cf-4af9-47f2-9aba-8eda6c2e6921
+		summarizeBy: none
+		sourceColumn: value
+
+	partition 'Clinical results' = m
+		mode: import
+		source =
+				let
+				    ClinicalSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/service_clinical.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    ClinicalHeaders = Table.PromoteHeaders(ClinicalSource, [PromoteAllScalars=true]),
+				    ClinicalColumns = Table.SelectColumns(ClinicalHeaders, {"service_code", "measure", "patients", "value"}),
+				    Clinical = Table.TransformColumnTypes(ClinicalColumns, {{"service_code", type text}, {"measure", type text}, {"patients", Int64.Type}, {"value", type number}}, "en-GB")
+				in
+				    Clinical
+

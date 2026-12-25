@@ -1,0 +1,37 @@
+/// Dates when a service's figures changed for reasons other than performance.
+table 'Known breaks'
+	lineageTag: 48cd3fb8-29bb-4acc-8c46-beafe75cc44e
+
+	/// Known breaks for the chosen service.
+	measure Breaks =
+			VAR Notes = CONCATENATEX ( 'Known breaks', 'Known breaks'[note], " " )
+			RETURN
+			    IF ( ISBLANK ( Notes ) || Notes = "", "None known.", Notes )
+		formatString: General
+		lineageTag: f2bd5c7a-a4f3-4b23-95a2-381aafefa29b
+
+	column service_code
+		dataType: string
+		isHidden
+		lineageTag: 160ecb35-8a03-4cbb-b811-42deaa91605f
+		summarizeBy: none
+		sourceColumn: service_code
+
+	column note
+		dataType: string
+		isHidden
+		lineageTag: 600bebe8-3dcd-4b7f-b62f-b460166c7560
+		summarizeBy: none
+		sourceColumn: note
+
+	partition 'Known breaks' = m
+		mode: import
+		source =
+				let
+				    BreaksSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/known_breaks.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    BreaksHeaders = Table.PromoteHeaders(BreaksSource, [PromoteAllScalars=true]),
+				    BreaksColumns = Table.SelectColumns(BreaksHeaders, {"service_code", "note"}),
+				    Breaks = Table.TransformColumnTypes(BreaksColumns, {{"service_code", type text}, {"note", type text}}, "en-GB")
+				in
+				    Breaks
+

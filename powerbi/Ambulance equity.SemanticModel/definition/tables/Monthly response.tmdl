@@ -1,0 +1,100 @@
+/// Average times for each service and month.
+table 'Monthly response'
+	lineageTag: 83344cd3-684c-472b-befb-78ec03169690
+
+	/// Average response to life-threatening calls in one month.
+	measure 'Category 1 by month' =
+			IF (
+			    HASONEVALUE ( Service[Service code] ) && HASONEVALUE ( Calendar[Month] ),
+			    MAX ( 'Monthly response'[c1_mean_min] )
+			)
+		formatString: 0.0 \m\i\n
+		lineageTag: 1717d859-a4af-4590-a323-b3bd4e7b813b
+
+	/// The same figure for England.
+	measure 'England category 1 by month' = CALCULATE ( [Category 1 by month], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
+		formatString: 0.0 \m\i\n
+		lineageTag: 22261e41-10d0-4a77-949e-7e6c27f30248
+
+	/// Average response to emergency calls in one month.
+	measure 'Category 2 by month' =
+			IF (
+			    HASONEVALUE ( Service[Service code] ) && HASONEVALUE ( Calendar[Month] ),
+			    MAX ( 'Monthly response'[c2_mean_min] )
+			)
+		formatString: 0.0 \m\i\n
+		lineageTag: f457fe71-965a-497c-82ea-300a22a7b916
+
+	/// The same figure for England.
+	measure 'England category 2 by month' = CALCULATE ( [Category 2 by month], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
+		formatString: 0.0 \m\i\n
+		lineageTag: 5f6da0d9-9882-4fbe-82bb-c1047f0869e0
+
+	/// Average hospital handover in one month. Published from October 2023.
+	measure 'Handover by month' =
+			IF (
+			    HASONEVALUE ( Service[Service code] ) && HASONEVALUE ( Calendar[Month] ),
+			    MAX ( 'Monthly response'[handover_mean_min] )
+			)
+		formatString: 0.0 \m\i\n
+		lineageTag: d9bbebbb-2930-46a3-a186-2cd5aca45200
+
+	/// The same figure for England.
+	measure 'England handover by month' = CALCULATE ( [Handover by month], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
+		formatString: 0.0 \m\i\n
+		lineageTag: b3e18a02-7770-4ba4-b48f-55af7a25288e
+
+	/// Months when the chosen service has no response times.
+	measure 'Missing months' =
+			VAR Gaps = FILTER ( VALUES ( Calendar[Month] ), NOT ISBLANK ( [England category 2 by month] ) && ISBLANK ( [Category 2 by month] ) )
+			RETURN
+			    IF ( COUNTROWS ( Gaps ) > 0, "No figures for " & CONCATENATEX ( Gaps, FORMAT ( Calendar[Month], "mmmm yyyy" ), " or ", Calendar[Month] ) & ": the line is joined across them." )
+		formatString: General
+		lineageTag: 44d1284a-3cba-4942-ad6e-fb4e9596e81c
+
+	column month
+		dataType: dateTime
+		isHidden
+		lineageTag: 05e1edd9-3358-4697-a7ea-acb6e825361f
+		summarizeBy: none
+		sourceColumn: month
+
+	column service_code
+		dataType: string
+		isHidden
+		lineageTag: 887e3834-4ae1-4fa6-beec-f80767ca1810
+		summarizeBy: none
+		sourceColumn: service_code
+
+	column c1_mean_min
+		dataType: double
+		isHidden
+		lineageTag: f4f0c6f7-0dfd-4c8c-88b1-9c6cf3093a0d
+		summarizeBy: none
+		sourceColumn: c1_mean_min
+
+	column c2_mean_min
+		dataType: double
+		isHidden
+		lineageTag: c2dc8e51-c430-4a1b-8fea-ebf353f4179c
+		summarizeBy: none
+		sourceColumn: c2_mean_min
+
+	column handover_mean_min
+		dataType: double
+		isHidden
+		lineageTag: 22610f92-b266-4fab-8001-eeae7fb0f939
+		summarizeBy: none
+		sourceColumn: handover_mean_min
+
+	partition 'Monthly response' = m
+		mode: import
+		source =
+				let
+				    MonthlySource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/monthly_response.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    MonthlyHeaders = Table.PromoteHeaders(MonthlySource, [PromoteAllScalars=true]),
+				    MonthlyColumns = Table.SelectColumns(MonthlyHeaders, {"month", "service_code", "c1_mean_min", "c2_mean_min", "handover_mean_min"}),
+				    Monthly = Table.TransformColumnTypes(MonthlyColumns, {{"month", type date}, {"service_code", type text}, {"c1_mean_min", type number}, {"c2_mean_min", type number}, {"handover_mean_min", type number}}, "en-GB")
+				in
+				    Monthly
+
