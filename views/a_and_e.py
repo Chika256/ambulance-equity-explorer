@@ -12,7 +12,7 @@ shares = read("ae_shares")
 missing = ae_unrecorded(shares)
 areas = ["England", *sorted(set(shares["area"]) - {"England"})]
 
-st.title("Who is recorded in A&E attendances?")
+st.title("Which ethnic groups are recorded at A&E?")
 st.markdown("Attendances at A&E in England, November 2025 to October 2026.")
 st.warning(
     f"**{100 * missing['England']:.1f}% of attendances have no ethnic group recorded.** That is "
@@ -28,7 +28,7 @@ by_group = here[here["breakdown"] == "Ethnicity"]
 recorded = by_group[~by_group["category"].isin(UNRECORDED)].sort_values("category")
 unrecorded = by_group[by_group["category"].isin(UNRECORDED)]
 left, right = st.columns(2)
-left.subheader("Recorded ethnic group")
+left.subheader("What share of visits is each group?")
 left.plotly_chart(
     charts.shares(
         [*recorded["category"], *unrecorded["category"]],
@@ -39,7 +39,7 @@ left.plotly_chart(
     key="groups",
 )
 left.caption(f"{by_group['attendances'].iloc[0]:,.0f} attendances. Grey: no ethnic group recorded.")
-right.subheader("No ethnic group recorded, by region")
+right.subheader("Where is ethnic group missing most?")
 ranked = missing.sort_values(ascending=False)
 right.plotly_chart(
     charts.shares(list(ranked.index), list(ranked), set(ranked.index) - {area}),
@@ -48,7 +48,8 @@ right.plotly_chart(
 )
 right.caption("Not stated and unknown together. The chosen area is in blue.")
 
-st.header("Main reason for attending")
+st.header("Why do people go to A&E?")
+st.markdown("The main problem recorded for each visit, as a share of all visits.")
 complaints = here[here["breakdown"] == "Chief Complaint"]
 known = complaints[complaints["category"] != "Unknown"].sort_values("share", ascending=False)
 unknown = complaints[complaints["category"] == "Unknown"]

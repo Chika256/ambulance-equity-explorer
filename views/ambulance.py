@@ -46,7 +46,11 @@ st.warning(
     icon="⚠️",
 )
 
-st.header("Compare the services")
+st.header("How do the services compare?")
+st.markdown(
+    "Pick a measure to see it for all 11 services. Darker areas on the map have higher numbers. "
+    "For response times, higher means slower."
+)
 key = st.selectbox("Measure", list(everything), format_func=lambda k: everything[k].label)
 measure = everything[key]
 shown = reliable(services, patients, key)
@@ -71,11 +75,12 @@ if len(shown) < len(services):
 if key in outcomes:
     st.info(
         "Before reading anything into a gap: services also differ in how **rural** they are, how "
-        "much **demand** they face and how long crews wait at **hospital handover**. The table at "
-        "the foot of the page puts all three side by side."
+        "much **demand** they face and how long crews wait at **hospital handover**. See "
+        "**What else could explain the differences?** further down."
     )
 
-st.header("One service over time")
+st.header("Is a service getting faster or slower?")
+st.markdown("Pick a service to see its response times each month, next to the England average.")
 names = service_names()
 pick, what = st.columns(2)
 code = pick.selectbox("Service", list(services.index), format_func=names.get, index=5)
@@ -89,7 +94,11 @@ relevant = breaks[
 if len(relevant):
     st.caption("**Known breaks in this line.** " + " ".join(relevant["note"]))
 
-st.header("Services beside the areas they serve")
+st.header("Do results differ by type of area?")
+st.markdown(
+    "Each dot is one ambulance service. Further right means more of the area characteristic you "
+    "pick, and further up means a higher result. For response times, higher means slower."
+)
 area_options = groups | DEPRIVATION | CONTEXT
 choose_x, choose_y = st.columns(2)
 across = choose_x.selectbox(
@@ -122,7 +131,12 @@ caveat.markdown(
 if len(points) < len(services):
     plot.caption(f"Services with fewer than {FEW_PATIENTS} patients for this measure are left out.")
 
-st.subheader("Rurality, demand and handovers for every service")
+st.subheader("What else could explain the differences?")
+st.markdown(
+    "Three things that can affect response times, for every service: how many people live in "
+    "**rural areas**, how many **incidents** there are for every 1,000 people, and how long crews "
+    "take to **hand patients over** at hospital."
+)
 columns = {up: outcomes[up], across: area_options[across]} | CONTEXT
 rows = pd.concat([points.sort_values(up), table.loc[["ENG"]]])
 display = pd.DataFrame({"Service": rows["service"]})
@@ -130,7 +144,7 @@ for column, spec in columns.items():
     display[spec.label] = [show(value, spec.unit) for value in rows[column]]
 st.dataframe(display, hide_index=True, width="stretch")
 
-with st.expander("Ethnic groups in each service area, in full"):
+with st.expander("Who lives in each area? All 19 census ethnic groups"):
     chosen = st.selectbox("Area", list(table.index), format_func=names.get, key="ethnic_area")
     detail = read("service_ethnicity").query("level == 'detail' and service_code == @chosen")
     detail = detail.sort_values("ethnic_group")
