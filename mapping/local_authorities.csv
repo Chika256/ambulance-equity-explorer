@@ -1,0 +1,297 @@
+lad_code,lad_name,main_icb,service_code,note,source
+E06000001,Hartlepool,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000002,Middlesbrough,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000003,Redcar and Cleveland,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000004,Stockton-on-Tees,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000005,Darlington,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000006,Halton,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000007,Warrington,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000008,Blackburn with Darwen,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000009,Blackpool,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000010,"Kingston upon Hull, City of",Humber and North Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E06000011,East Riding of Yorkshire,Humber and North Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E06000012,North East Lincolnshire,Humber and North Yorkshire,RX9,In a Yorkshire ICB but answered by East Midlands,https://www.nelincs.gov.uk/assets/uploads/2024/06/7.-East-Midlands-Ambulance-Service-NE.Lincolnshire.pdf
+E06000013,North Lincolnshire,Humber and North Yorkshire,RX9,In a Yorkshire ICB but answered by East Midlands,https://www.nelincs.gov.uk/assets/uploads/2024/06/7.-East-Midlands-Ambulance-Service-NE.Lincolnshire.pdf
+E06000014,York,Humber and North Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E06000015,Derby,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E06000016,Leicester,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E06000017,Rutland,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E06000018,Nottingham,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E06000019,"Herefordshire, County of",Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E06000020,Telford and Wrekin,"Shropshire, Telford and Wrekin",RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E06000021,Stoke-on-Trent,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E06000022,Bath and North East Somerset,"Bath and North East Somerset, Swindon and Wiltshire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000023,"Bristol, City of","Bristol, North Somerset and South Gloucestershire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000024,North Somerset,"Bristol, North Somerset and South Gloucestershire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000025,South Gloucestershire,"Bristol, North Somerset and South Gloucestershire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000026,Plymouth,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000027,Torbay,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000030,Swindon,"Bath and North East Somerset, Swindon and Wiltshire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000031,Peterborough,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000032,Luton,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000033,Southend-on-Sea,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000034,Thurrock,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000035,Medway,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E06000036,Bracknell Forest,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000037,West Berkshire,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000038,Reading,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000039,Slough,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000040,Windsor and Maidenhead,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000041,Wokingham,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000042,Milton Keynes,Central East,RYE,Historic Buckinghamshire; in an otherwise East of England ICB,https://www.scas.nhs.uk/about-scas/
+E06000043,Brighton and Hove,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E06000044,Portsmouth,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000045,Southampton,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E06000046,Isle of Wight,Hampshire and Isle of Wight,R1F,Run by the island's own NHS trust,https://www.cqc.org.uk/provider/R1F/reports/AP28059/emergency-and-urgent-care
+E06000047,County Durham,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000049,Cheshire East,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000050,Cheshire West and Chester,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000051,Shropshire,"Shropshire, Telford and Wrekin",RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E06000052,Cornwall,Cornwall and the Isles of Scilly,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000053,Isles of Scilly,Cornwall and the Isles of Scilly,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000054,Wiltshire,"Bath and North East Somerset, Swindon and Wiltshire",RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000055,Bedford,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000056,Central Bedfordshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E06000057,Northumberland,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E06000058,"Bournemouth, Christchurch and Poole",Dorset,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000059,Dorset,Dorset,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E06000060,Buckinghamshire,Thames Valley,RYE,Four LSOAs are in an otherwise East of England ICB; the county is South Central,https://www.scas.nhs.uk/about-scas/
+E06000061,North Northamptonshire,Northamptonshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E06000062,West Northamptonshire,Northamptonshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E06000063,Cumberland,North East and North Cumbria,RX7,Cumbria is North West although most of Cumberland is in the North East and North Cumbria ICB,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000064,Westmorland and Furness,Lancashire and South Cumbria,RX7,Cumbria is North West although most of Cumberland is in the North East and North Cumbria ICB,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E06000065,North Yorkshire,Humber and North Yorkshire,RX8,Three LSOAs are in the Lancashire and South Cumbria ICB; the county is Yorkshire,https://www.yas.nhs.uk/about-us/about-us/
+E06000066,Somerset,Somerset,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000008,Cambridge,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000009,East Cambridgeshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000010,Fenland,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000011,Huntingdonshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000012,South Cambridgeshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000032,Amber Valley,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000033,Bolsover,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000034,Chesterfield,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000035,Derbyshire Dales,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000036,Erewash,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000037,High Peak,Derby and Derbyshire,RX9,Split: Glossop area is North West (see splits.csv),https://www.emas.nhs.uk/your-service/999
+E07000038,North East Derbyshire,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000039,South Derbyshire,Derby and Derbyshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000040,East Devon,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000041,Exeter,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000042,Mid Devon,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000043,North Devon,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000044,South Hams,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000045,Teignbridge,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000046,Torridge,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000047,West Devon,Devon,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000061,Eastbourne,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000062,Hastings,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000063,Lewes,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000064,Rother,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000065,Wealden,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000066,Basildon,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000067,Braintree,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000068,Brentwood,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000069,Castle Point,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000070,Chelmsford,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000071,Colchester,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000072,Epping Forest,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000073,Harlow,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000074,Maldon,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000075,Rochford,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000076,Tendring,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000077,Uttlesford,Essex,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000078,Cheltenham,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000079,Cotswold,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000080,Forest of Dean,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000081,Gloucester,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000082,Stroud,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000083,Tewkesbury,Gloucestershire,RYF,,https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+E07000084,Basingstoke and Deane,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000085,East Hampshire,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000086,Eastleigh,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000087,Fareham,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000088,Gosport,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000089,Hart,Hampshire and Isle of Wight,RYE,Split: north-east part is South East Coast (see splits.csv),https://www.scas.nhs.uk/about-scas/
+E07000090,Havant,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000091,New Forest,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000092,Rushmoor,Hampshire and Isle of Wight,RYD,North East Hampshire,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000093,Test Valley,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000094,Winchester,Hampshire and Isle of Wight,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000095,Broxbourne,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000096,Dacorum,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000098,Hertsmere,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000099,North Hertfordshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000102,Three Rivers,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000103,Watford,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000105,Ashford,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000106,Canterbury,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000107,Dartford,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000108,Dover,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000109,Gravesham,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000110,Maidstone,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000111,Sevenoaks,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000112,Folkestone and Hythe,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000113,Swale,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000114,Thanet,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000115,Tonbridge and Malling,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000116,Tunbridge Wells,Kent and Medway,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000117,Burnley,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000118,Chorley,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000119,Fylde,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000120,Hyndburn,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000121,Lancaster,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000122,Pendle,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000123,Preston,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000124,Ribble Valley,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000125,Rossendale,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000126,South Ribble,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000127,West Lancashire,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000128,Wyre,Lancashire and South Cumbria,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E07000129,Blaby,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000130,Charnwood,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000131,Harborough,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000132,Hinckley and Bosworth,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000133,Melton,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000134,North West Leicestershire,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000135,Oadby and Wigston,"Leicester, Leicestershire and Rutland",RX9,,https://www.emas.nhs.uk/your-service/999
+E07000136,Boston,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000137,East Lindsey,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000138,Lincoln,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000139,North Kesteven,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000140,South Holland,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000141,South Kesteven,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000142,West Lindsey,Lincolnshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000143,Breckland,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000144,Broadland,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000145,Great Yarmouth,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000146,King's Lynn and West Norfolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000147,North Norfolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000148,Norwich,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000149,South Norfolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000170,Ashfield,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000171,Bassetlaw,Nottingham and Nottinghamshire,RX9,Nottinghamshire,https://www.emas.nhs.uk/your-service/999
+E07000172,Broxtowe,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000173,Gedling,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000174,Mansfield,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000175,Newark and Sherwood,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000176,Rushcliffe,Nottingham and Nottinghamshire,RX9,,https://www.emas.nhs.uk/your-service/999
+E07000177,Cherwell,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000178,Oxford,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000179,South Oxfordshire,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000180,Vale of White Horse,Thames Valley,RYE,Split: Shrivenham and Watchfield are South Western (see splits.csv),https://www.scas.nhs.uk/about-scas/
+E07000181,West Oxfordshire,Thames Valley,RYE,,https://www.scas.nhs.uk/about-scas/
+E07000192,Cannock Chase,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000193,East Staffordshire,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000194,Lichfield,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000195,Newcastle-under-Lyme,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000196,South Staffordshire,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000197,Stafford,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000198,Staffordshire Moorlands,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000199,Tamworth,Staffordshire and Stoke-on-Trent,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000200,Babergh,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000202,Ipswich,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000203,Mid Suffolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000207,Elmbridge,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000208,Epsom and Ewell,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000209,Guildford,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000210,Mole Valley,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000211,Reigate and Banstead,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000212,Runnymede,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000213,Spelthorne,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000214,Surrey Heath,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000215,Tandridge,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000216,Waverley,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000217,Woking,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000218,North Warwickshire,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000219,Nuneaton and Bedworth,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000220,Rugby,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000221,Stratford-on-Avon,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000222,Warwick,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000223,Adur,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000224,Arun,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000225,Chichester,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000226,Crawley,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000227,Horsham,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000228,Mid Sussex,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000229,Worthing,Surrey and Sussex,RYD,,https://www.secamb.nhs.uk/what-we-do/about-us/
+E07000234,Bromsgrove,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000235,Malvern Hills,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000236,Redditch,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000237,Worcester,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000238,Wychavon,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000239,Wyre Forest,Herefordshire and Worcestershire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E07000240,St Albans,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000241,Welwyn Hatfield,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000242,East Hertfordshire,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000243,Stevenage,Central East,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000244,East Suffolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E07000245,West Suffolk,Norfolk and Suffolk,RYC,,https://www.eastamb.nhs.uk/about-us
+E08000001,Bolton,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000002,Bury,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000003,Manchester,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000004,Oldham,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000005,Rochdale,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000006,Salford,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000007,Stockport,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000008,Tameside,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000009,Trafford,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000010,Wigan,Greater Manchester,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000011,Knowsley,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000012,Liverpool,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000013,St. Helens,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000014,Sefton,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000015,Wirral,Cheshire and Merseyside,RX7,,https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+E08000017,Doncaster,South Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000018,Rotherham,South Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000021,Newcastle upon Tyne,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E08000022,North Tyneside,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E08000023,South Tyneside,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E08000024,Sunderland,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E08000025,Birmingham,Birmingham and Solihull,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000026,Coventry,Coventry and Warwickshire,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000027,Dudley,Black Country,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000028,Sandwell,Black Country,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000029,Solihull,Birmingham and Solihull,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000030,Walsall,Black Country,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000031,Wolverhampton,Black Country,RYA,,https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+E08000032,Bradford,West Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000033,Calderdale,West Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000034,Kirklees,West Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000035,Leeds,West Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000036,Wakefield,West Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000037,Gateshead,North East and North Cumbria,RX6,,https://www.neas.nhs.uk/about-us
+E08000038,Barnsley,South Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E08000039,Sheffield,South Yorkshire,RX8,,https://www.yas.nhs.uk/about-us/about-us/
+E09000001,City of London,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000002,Barking and Dagenham,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000003,Barnet,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000004,Bexley,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000005,Brent,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000006,Bromley,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000007,Camden,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000008,Croydon,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000009,Ealing,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000010,Enfield,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000011,Greenwich,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000012,Hackney,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000013,Hammersmith and Fulham,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000014,Haringey,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000015,Harrow,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000016,Havering,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000017,Hillingdon,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000018,Hounslow,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000019,Islington,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000020,Kensington and Chelsea,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000021,Kingston upon Thames,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000022,Lambeth,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000023,Lewisham,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000024,Merton,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000025,Newham,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000026,Redbridge,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000027,Richmond upon Thames,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000028,Southwark,South East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000029,Sutton,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000030,Tower Hamlets,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000031,Waltham Forest,North East London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000032,Wandsworth,South West London,RRU,,https://www.londonambulance.nhs.uk/about-us/
+E09000033,Westminster,West and North London,RRU,,https://www.londonambulance.nhs.uk/about-us/

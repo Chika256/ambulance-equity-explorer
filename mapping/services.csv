@@ -1,0 +1,12 @@
+service_code,service,short_name,area_as_described_by_source,source
+RX6,North East Ambulance Service,North East,"County Durham, Northumberland, Tyne and Wear, Darlington, Hartlepool, Middlesbrough, Redcar and Cleveland, Stockton-on-Tees",https://www.neas.nhs.uk/about-us
+RX7,North West Ambulance Service,North West,"Cumbria, Lancashire, Cheshire, Merseyside, Greater Manchester and Glossop (Derbyshire)",https://www.nwas.nhs.uk/about/strategy/where-we-are-today/our-population-and-geography/
+RX8,Yorkshire Ambulance Service,Yorkshire,Yorkshire and the Humber (see the note on North and North East Lincolnshire),https://www.yas.nhs.uk/about-us/about-us/
+RX9,East Midlands Ambulance Service,East Midlands,"Northamptonshire, Leicestershire, Rutland, Nottinghamshire, Derbyshire and Lincolnshire",https://www.emas.nhs.uk/your-service/999
+RYA,West Midlands Ambulance Service,West Midlands,"Shropshire, Herefordshire, Worcestershire, Staffordshire, Warwickshire, Coventry, Birmingham and the Black Country",https://www.wmas.nhs.uk/about-us/our-trust/who-we-are/
+RYC,East of England Ambulance Service,East of England,"Bedfordshire, Hertfordshire, Essex, Norfolk, Suffolk and Cambridgeshire",https://www.eastamb.nhs.uk/about-us
+RRU,London Ambulance Service,London,Everyone in London,https://www.londonambulance.nhs.uk/about-us/
+RYD,South East Coast Ambulance Service,South East Coast,"Brighton and Hove, East Sussex, West Sussex, Kent, Surrey and North East Hampshire",https://www.secamb.nhs.uk/what-we-do/about-us/
+RYE,South Central Ambulance Service,South Central,"Berkshire, Buckinghamshire, Hampshire and Oxfordshire",https://www.scas.nhs.uk/about-scas/
+RYF,South Western Ambulance Service,South Western,"Bath and North East Somerset, Bristol, Cornwall and the Isles of Scilly, Devon, Dorset, Gloucestershire, Wiltshire, Somerset, South Gloucestershire, Swindon (plus Watchfield and Shrivenham)",https://www.swast.nhs.uk/services-we-provide-communities-we-serve
+R1F,Isle of Wight NHS Trust,Isle of Wight,Isle of Wight,https://www.cqc.org.uk/provider/R1F/reports/AP28059/emergency-and-urgent-care
