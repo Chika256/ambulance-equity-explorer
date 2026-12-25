@@ -4,7 +4,7 @@ summary: "A map and dashboard comparing England's 11 ambulance services with the
 stack: ["Python", "SQL", "DuckDB", "GeoPandas", "Streamlit", "Plotly", "pytest", "GitHub Actions"]
 highlight: "Mapped all 33,755 neighbourhoods in England to an ambulance service and found average emergency response ranged from 21 to 39 minutes"
 repo: "https://github.com/Chika256/ambulance-equity-explorer"
-demo: ""
+demo: "https://ambulance-equity-explorer-chika.streamlit.app/"
 privateCode: false
 image: "/images/projects/ambulance-equity-explorer.png"
 featured: false

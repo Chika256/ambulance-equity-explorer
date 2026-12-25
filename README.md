@@ -3,6 +3,8 @@
 A map and dashboard that puts response times and clinical measures for England's 11 ambulance services
 beside the ethnic mix, deprivation and rurality of the areas they serve.
 
+**[Open the live dashboard](https://ambulance-equity-explorer-chika.streamlit.app/)**
+
 ![The dashboard: a caveat, a map of England shaded by average Category 2 response, and a ranked bar chart of the 11 services](docs/dashboard.png)
 
 > **What this cannot show.** The data describes services and areas, not patients. It cannot show that any
