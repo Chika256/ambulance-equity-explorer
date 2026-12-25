@@ -1,0 +1,289 @@
+service_code,level,ethnic_group,people,share
+ENG,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",629616,0.01114559738
+ENG,detail,"Asian, Asian British or Asian Welsh: Chinese",431189,0.0076330001
+ENG,detail,"Asian, Asian British or Asian Welsh: Indian",1843159,0.03262799568
+ENG,detail,"Asian, Asian British or Asian Welsh: Other Asian",952275,0.01685737616
+ENG,detail,"Asian, Asian British or Asian Welsh: Pakistani",1570259,0.02779706139
+ENG,detail,"Black, Black British, Black Welsh, Caribbean or African: African",1468483,0.02599540082
+ENG,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",619418,0.0109650702
+ENG,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",293769,0.005200361805
+ENG,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,454433,0.00804447037
+ENG,detail,Mixed or Multiple ethnic groups: White and Asian,474062,0.008391947135
+ENG,detail,Mixed or Multiple ethnic groups: White and Black African,241530,0.00427561583
+ENG,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,499279,0.008838343874
+ENG,detail,Other ethnic group: Any other ethnic group,908864,0.01608890534
+ENG,detail,Other ethnic group: Arab,320150,0.005667363921
+ENG,detail,"White: English, Welsh, Scottish, Northern Irish or British",41540932,0.7353664822
+ENG,detail,White: Gypsy or Irish Traveller,64214,0.001136729992
+ENG,detail,White: Irish,494360,0.008751266682
+ENG,detail,White: Other White,3585014,0.06346268625
+ENG,detail,White: Roma,99102,0.001754324846
+ENG,group,"Asian, Asian British or Asian Welsh",5426498,0.09606103072
+ENG,group,"Black, Black British, Black Welsh, Caribbean or African",2381670,0.04216083283
+ENG,group,Mixed or Multiple ethnic groups,1669304,0.02955037721
+ENG,group,Other ethnic group,1229014,0.02175626926
+ENG,group,White,45783622,0.81047149
+R1F,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",152,0.001082135509
+R1F,detail,"Asian, Asian British or Asian Welsh: Chinese",254,0.00180830539
+R1F,detail,"Asian, Asian British or Asian Welsh: Indian",318,0.002263941394
+R1F,detail,"Asian, Asian British or Asian Welsh: Other Asian",848,0.00603717705
+R1F,detail,"Asian, Asian British or Asian Welsh: Pakistani",99,0.0007048119434
+R1F,detail,"Black, Black British, Black Welsh, Caribbean or African: African",299,0.002128674455
+R1F,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",129,0.0009183913201
+R1F,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",54,0.0003844428782
+R1F,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,430,0.0030613044
+R1F,detail,Mixed or Multiple ethnic groups: White and Asian,592,0.004214633035
+R1F,detail,Mixed or Multiple ethnic groups: White and Black African,205,0.001459459075
+R1F,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,492,0.003502701779
+R1F,detail,Other ethnic group: Any other ethnic group,292,0.002078839267
+R1F,detail,Other ethnic group: Arab,88,0.0006264995052
+R1F,detail,"White: English, Welsh, Scottish, Northern Irish or British",131687,0.937520913
+R1F,detail,White: Gypsy or Irish Traveller,64,0.0004556360038
+R1F,detail,White: Irish,832,0.005923268049
+R1F,detail,White: Other White,3551,0.0252806789
+R1F,detail,White: Roma,77,0.0005481870671
+R1F,group,"Asian, Asian British or Asian Welsh",1671,0.01189637129
+R1F,group,"Black, Black British, Black Welsh, Caribbean or African",482,0.003431508654
+R1F,group,Mixed or Multiple ethnic groups,1719,0.01223809829
+R1F,group,Other ethnic group,380,0.002705338772
+R1F,group,White,136211,0.969728683
+RRU,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",322042,0.03659647197
+RRU,detail,"Asian, Asian British or Asian Welsh: Chinese",147547,0.01676706656
+RRU,detail,"Asian, Asian British or Asian Welsh: Indian",656281,0.07457899659
+RRU,detail,"Asian, Asian British or Asian Welsh: Other Asian",401288,0.04560189368
+RRU,detail,"Asian, Asian British or Asian Welsh: Pakistani",290597,0.03302309936
+RRU,detail,"Black, Black British, Black Welsh, Caribbean or African: African",697030,0.07920966475
+RRU,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",345465,0.03925823398
+RRU,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",145859,0.01657524424
+RRU,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,170684,0.01939632788
+RRU,detail,Mixed or Multiple ethnic groups: White and Asian,125151,0.01422201161
+RRU,detail,Mixed or Multiple ethnic groups: White and Black African,77337,0.008788485206
+RRU,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,132574,0.01506555255
+RRU,detail,Other ethnic group: Any other ethnic group,416899,0.04737590925
+RRU,detail,Other ethnic group: Arab,139802,0.01588693392
+RRU,detail,"White: English, Welsh, Scottish, Northern Irish or British",3239337,0.3681144252
+RRU,detail,White: Gypsy or Irish Traveller,7018,0.0007975172191
+RRU,detail,White: Irish,156400,0.01777311101
+RRU,detail,White: Other White,1290800,0.1466849852
+RRU,detail,White: Roma,37699,0.00428406977
+RRU,group,"Asian, Asian British or Asian Welsh",1817755,0.2065675282
+RRU,group,"Black, Black British, Black Welsh, Caribbean or African",1188354,0.135043143
+RRU,group,Mixed or Multiple ethnic groups,505746,0.05747237724
+RRU,group,Other ethnic group,556701,0.06326284318
+RRU,group,White,4731254,0.5376541084
+RX6,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",16349,0.00617645181
+RX6,detail,"Asian, Asian British or Asian Welsh: Chinese",14437,0.005454121645
+RX6,detail,"Asian, Asian British or Asian Welsh: Indian",22032,0.008323419553
+RX6,detail,"Asian, Asian British or Asian Welsh: Other Asian",17952,0.006782045562
+RX6,detail,"Asian, Asian British or Asian Welsh: Pakistani",27269,0.01030189396
+RX6,detail,"Black, Black British, Black Welsh, Caribbean or African: African",22055,0.008332108671
+RX6,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",1686,0.0006369501347
+RX6,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",2864,0.001081984096
+RX6,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,8604,0.003250485741
+RX6,detail,Mixed or Multiple ethnic groups: White and Asian,12474,0.004712524306
+RX6,detail,Mixed or Multiple ethnic groups: White and Black African,6546,0.002472998566
+RX6,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,5623,0.002124300479
+RX6,detail,Other ethnic group: Any other ethnic group,15928,0.00601740317
+RX6,detail,Other ethnic group: Arab,10401,0.003929370315
+RX6,detail,"White: English, Welsh, Scottish, Northern Irish or British",2397571,0.9057729367
+RX6,detail,White: Gypsy or Irish Traveller,2612,0.0009867815847
+RX6,detail,White: Irish,8415,0.003179083857
+RX6,detail,White: Other White,51786,0.01956411606
+RX6,detail,White: Roma,2385,0.000901023767
+RX6,group,"Asian, Asian British or Asian Welsh",98039,0.03703793253
+RX6,group,"Black, Black British, Black Welsh, Caribbean or African",26605,0.0100510429
+RX6,group,Mixed or Multiple ethnic groups,33247,0.01256030909
+RX6,group,Other ethnic group,26329,0.009946773485
+RX6,group,White,2462769,0.930403942
+RX7,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",60877,0.008170560535
+RX7,detail,"Asian, Asian British or Asian Welsh: Chinese",54147,0.007267298673
+RX7,detail,"Asian, Asian British or Asian Welsh: Indian",140402,0.01884394829
+RX7,detail,"Asian, Asian British or Asian Welsh: Other Asian",63912,0.008577900766
+RX7,detail,"Asian, Asian British or Asian Welsh: Pakistani",303603,0.04074784714
+RX7,detail,"Black, Black British, Black Welsh, Caribbean or African: African",126724,0.01700816586
+RX7,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",25948,0.003482591205
+RX7,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",21389,0.002870708466
+RX7,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,38558,0.005175032822
+RX7,detail,Mixed or Multiple ethnic groups: White and Asian,47965,0.006437586216
+RX7,detail,Mixed or Multiple ethnic groups: White and Black African,30057,0.004034077533
+RX7,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,47178,0.006331959606
+RX7,detail,Other ethnic group: Any other ethnic group,66338,0.008903504522
+RX7,detail,Other ethnic group: Arab,43838,0.005883684031
+RX7,detail,"White: English, Welsh, Scottish, Northern Irish or British",6050966,0.8121258275
+RX7,detail,White: Gypsy or Irish Traveller,5750,0.0007717319033
+RX7,detail,White: Irish,61676,0.008277797716
+RX7,detail,White: Other White,254067,0.03409941034
+RX7,detail,White: Roma,7379,0.0009903669068
+RX7,group,"Asian, Asian British or Asian Welsh",622941,0.0836075554
+RX7,group,"Black, Black British, Black Welsh, Caribbean or African",174061,0.02336146553
+RX7,group,Mixed or Multiple ethnic groups,163758,0.02197865618
+RX7,group,Other ethnic group,110176,0.01478718855
+RX7,group,White,6379838,0.8562651343
+RX8,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",26870,0.005213195846
+RX8,detail,"Asian, Asian British or Asian Welsh: Chinese",28657,0.005559901502
+RX8,detail,"Asian, Asian British or Asian Welsh: Indian",79689,0.01546089929
+RX8,detail,"Asian, Asian British or Asian Welsh: Other Asian",48712,0.009450881878
+RX8,detail,"Asian, Asian British or Asian Welsh: Pakistani",295090,0.05725202688
+RX8,detail,"Black, Black British, Black Welsh, Caribbean or African: African",79610,0.01544557206
+RX8,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",22578,0.004380481422
+RX8,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",13834,0.002684010098
+RX8,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,24281,0.004710889778
+RX8,detail,Mixed or Multiple ethnic groups: White and Asian,35666,0.006919755975
+RX8,detail,Mixed or Multiple ethnic groups: White and Black African,15076,0.00292497732
+RX8,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,38550,0.007479296609
+RX8,detail,Other ethnic group: Any other ethnic group,51798,0.01004961364
+RX8,detail,Other ethnic group: Arab,24891,0.004829239219
+RX8,detail,"White: English, Welsh, Scottish, Northern Irish or British",4135363,0.8023244218
+RX8,detail,White: Gypsy or Irish Traveller,5663,0.001098709642
+RX8,detail,White: Irish,24357,0.004725634954
+RX8,detail,White: Other White,194435,0.03772339912
+RX8,detail,White: Roma,9108,0.001767092957
+RX8,group,"Asian, Asian British or Asian Welsh",479018,0.09293690539
+RX8,group,"Black, Black British, Black Welsh, Caribbean or African",116022,0.02251006358
+RX8,group,Mixed or Multiple ethnic groups,113573,0.02203491968
+RX8,group,Other ethnic group,76689,0.01487885286
+RX8,group,White,4368926,0.8476392585
+RX9,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",23163,0.004477298629
+RX9,detail,"Asian, Asian British or Asian Welsh: Chinese",23732,0.004587283645
+RX9,detail,"Asian, Asian British or Asian Welsh: Indian",231464,0.04474089927
+RX9,detail,"Asian, Asian British or Asian Welsh: Other Asian",48177,0.009312386826
+RX9,detail,"Asian, Asian British or Asian Welsh: Pakistani",72353,0.01398549358
+RX9,detail,"Black, Black British, Black Welsh, Caribbean or African: African",84412,0.01631644139
+RX9,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",30956,0.005983648765
+RX9,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",16179,0.003127324376
+RX9,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,26513,0.005124837825
+RX9,detail,Mixed or Multiple ethnic groups: White and Asian,31839,0.0061543285
+RX9,detail,Mixed or Multiple ethnic groups: White and Black African,14869,0.002874107556
+RX9,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,46980,0.009081012372
+RX9,detail,Other ethnic group: Any other ethnic group,50377,0.009737636447
+RX9,detail,Other ethnic group: Arab,13923,0.002691250218
+RX9,detail,"White: English, Welsh, Scottish, Northern Irish or British",4146765,0.8015501122
+RX9,detail,White: Gypsy or Irish Traveller,4859,0.0009392217777
+RX9,detail,White: Irish,27766,0.005367036814
+RX9,detail,White: Other White,271578,0.05249474623
+RX9,detail,White: Roma,7527,0.001454933591
+RX9,group,"Asian, Asian British or Asian Welsh",398889,0.07710336195
+RX9,group,"Black, Black British, Black Welsh, Caribbean or African",131547,0.02542741453
+RX9,group,Mixed or Multiple ethnic groups,120201,0.02323428625
+RX9,group,Other ethnic group,64300,0.01242888667
+RX9,group,White,4458495,0.8618060506
+RYA,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",77500,0.01302361661
+RYA,detail,"Asian, Asian British or Asian Welsh: Chinese",33303,0.005596458114
+RYA,detail,"Asian, Asian British or Asian Welsh: Indian",276003,0.04638138392
+RYA,detail,"Asian, Asian British or Asian Welsh: Other Asian",88227,0.01482625319
+RYA,detail,"Asian, Asian British or Asian Welsh: Pakistani",319148,0.05363175732
+RYA,detail,"Black, Black British, Black Welsh, Caribbean or African: African",146130,0.02455665929
+RYA,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",90194,0.01515680098
+RYA,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",32768,0.005506553148
+RYA,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,34582,0.0058113898
+RYA,detail,Mixed or Multiple ethnic groups: White and Asian,46470,0.007809128564
+RYA,detail,Mixed or Multiple ethnic groups: White and Black African,16017,0.002691603448
+RYA,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,81160,0.0136386674
+RYA,detail,Other ethnic group: Any other ethnic group,92448,0.01553557817
+RYA,detail,Other ethnic group: Arab,31767,0.005338338435
+RYA,detail,"White: English, Welsh, Scottish, Northern Irish or British",4275554,0.7184925945
+RYA,detail,White: Gypsy or Irish Traveller,6214,0.001044241982
+RYA,detail,White: Irish,47852,0.008041369056
+RYA,detail,White: Other White,248582,0.0417733763
+RYA,detail,White: Roma,6809,0.001144229748
+RYA,group,"Asian, Asian British or Asian Welsh",794181,0.1334594692
+RYA,group,"Black, Black British, Black Welsh, Caribbean or African",269092,0.04522001342
+RYA,group,Mixed or Multiple ethnic groups,178229,0.02995078921
+RYA,group,Other ethnic group,124215,0.0208739166
+RYA,group,White,4585011,0.7704958116
+RYC,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",50680,0.007999943173
+RYC,detail,"Asian, Asian British or Asian Welsh: Chinese",38429,0.006066097399
+RYC,detail,"Asian, Asian British or Asian Welsh: Indian",136970,0.02162099875
+RYC,detail,"Asian, Asian British or Asian Welsh: Other Asian",80325,0.01267946794
+RYC,detail,"Asian, Asian British or Asian Welsh: Pakistani",99465,0.01570075666
+RYC,detail,"Black, Black British, Black Welsh, Caribbean or African: African",118675,0.01873309503
+RYC,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",41877,0.006610371355
+RYC,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",24288,0.003833911203
+RYC,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,48909,0.007720387148
+RYC,detail,Mixed or Multiple ethnic groups: White and Asian,51473,0.008125119869
+RYC,detail,Mixed or Multiple ethnic groups: White and Black African,27399,0.00432498901
+RYC,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,51930,0.008197258267
+RYC,detail,Other ethnic group: Any other ethnic group,70623,0.01114798711
+RYC,detail,Other ethnic group: Arab,15648,0.002470069273
+RYC,detail,"White: English, Welsh, Scottish, Northern Irish or British",4972191,0.7848706678
+RYC,detail,White: Gypsy or Irish Traveller,8961,0.001414512446
+RYC,detail,White: Irish,57990,0.009153841843
+RYC,detail,White: Other White,429553,0.06780583248
+RYC,detail,White: Roma,9659,0.001524693195
+RYC,group,"Asian, Asian British or Asian Welsh",405869,0.06406726393
+RYC,group,"Black, Black British, Black Welsh, Caribbean or African",184840,0.02917737759
+RYC,group,Mixed or Multiple ethnic groups,179711,0.02836775429
+RYC,group,Other ethnic group,86271,0.01361805638
+RYC,group,White,5478354,0.8647695478
+RYD,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",19404,0.003928967571
+RYD,detail,"Asian, Asian British or Asian Welsh: Chinese",29489,0.005971002097
+RYD,detail,"Asian, Asian British or Asian Welsh: Indian",93131,0.01885738398
+RYD,detail,"Asian, Asian British or Asian Welsh: Other Asian",83285,0.01686374274
+RYD,detail,"Asian, Asian British or Asian Welsh: Pakistani",34833,0.00705306779
+RYD,detail,"Black, Black British, Black Welsh, Caribbean or African: African",71110,0.0143985201
+RYD,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",18232,0.003691658254
+RYD,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",12787,0.002589141843
+RYD,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,38754,0.007847001095
+RYD,detail,Mixed or Multiple ethnic groups: White and Asian,46749,0.009465847504
+RYD,detail,Mixed or Multiple ethnic groups: White and Black African,20534,0.004157772629
+RYD,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,29630,0.005999552109
+RYD,detail,Other ethnic group: Any other ethnic group,54260,0.01098669245
+RYD,detail,Other ethnic group: Arab,14915,0.00302002429
+RYD,detail,"White: English, Welsh, Scottish, Northern Irish or British",4016936,0.8133586517
+RYD,detail,White: Gypsy or Irish Traveller,11432,0.002314778256
+RYD,detail,White: Irish,43151,0.008737315999
+RYD,detail,White: Other White,293122,0.05935203217
+RYD,detail,White: Roma,6948,0.001406847386
+RYD,group,"Asian, Asian British or Asian Welsh",260142,0.05267416418
+RYD,group,"Black, Black British, Black Welsh, Caribbean or African",102129,0.02067932019
+RYD,group,Mixed or Multiple ethnic groups,135667,0.02747017334
+RYD,group,Other ethnic group,69175,0.01400671674
+RYD,group,White,4371589,0.8851696255
+RYE,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",20360,0.004856426524
+RYE,detail,"Asian, Asian British or Asian Welsh: Chinese",34632,0.008260695647
+RYE,detail,"Asian, Asian British or Asian Welsh: Indian",148005,0.03530331079
+RYE,detail,"Asian, Asian British or Asian Welsh: Other Asian",75333,0.01796901667
+RYE,detail,"Asian, Asian British or Asian Welsh: Pakistani",110345,0.02632035289
+RYE,detail,"Black, Black British, Black Welsh, Caribbean or African: African",79018,0.0188479917
+RYE,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",25133,0.005994919834
+RYE,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",14671,0.003499441726
+RYE,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,32762,0.007814648614
+RYE,detail,Mixed or Multiple ethnic groups: White and Asian,40699,0.009707843964
+RYE,detail,Mixed or Multiple ethnic groups: White and Black African,17866,0.004261538128
+RYE,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,31907,0.007610707323
+RYE,detail,Other ethnic group: Any other ethnic group,51463,0.01227535748
+RYE,detail,Other ethnic group: Arab,14540,0.003468194581
+RYE,detail,"White: English, Welsh, Scottish, Northern Irish or British",3160881,0.7539580711
+RYE,detail,White: Gypsy or Irish Traveller,5261,0.001254894889
+RYE,detail,White: Irish,34178,0.008152404015
+RYE,detail,White: Other White,289580,0.06907288766
+RYE,detail,White: Roma,5749,0.001371296468
+RYE,group,"Asian, Asian British or Asian Welsh",388675,0.09270980252
+RYE,group,"Black, Black British, Black Welsh, Caribbean or African",118822,0.02834235326
+RYE,group,Mixed or Multiple ethnic groups,123234,0.02939473803
+RYE,group,Other ethnic group,66003,0.01574355206
+RYE,group,White,3495649,0.8338095541
+RYF,detail,"Asian, Asian British or Asian Welsh: Bangladeshi",12219,0.002140847025
+RYF,detail,"Asian, Asian British or Asian Welsh: Chinese",26562,0.004653832447
+RYF,detail,"Asian, Asian British or Asian Welsh: Indian",58864,0.01031334964
+RYF,detail,"Asian, Asian British or Asian Welsh: Other Asian",44216,0.007746926266
+RYF,detail,"Asian, Asian British or Asian Welsh: Pakistani",17457,0.003058578158
+RYF,detail,"Black, Black British, Black Welsh, Caribbean or African: African",43420,0.007607461971
+RYF,detail,"Black, Black British, Black Welsh, Caribbean or African: Caribbean",17220,0.003017054241
+RYF,detail,"Black, Black British, Black Welsh, Caribbean or African: Other Black",9076,0.001590173304
+RYF,detail,Mixed or Multiple ethnic groups: Other Mixed or Multiple ethnic groups,30356,0.005318565536
+RYF,detail,Mixed or Multiple ethnic groups: White and Asian,34984,0.006129420764
+RYF,detail,Mixed or Multiple ethnic groups: White and Black African,15624,0.002737424823
+RYF,detail,Mixed or Multiple ethnic groups: White and Black Caribbean,33255,0.005826488895
+RYF,detail,Other ethnic group: Any other ethnic group,38438,0.006734583676
+RYF,detail,Other ethnic group: Arab,10337,0.001811108576
+RYF,detail,"White: English, Welsh, Scottish, Northern Irish or British",5013681,0.8784290083
+RYF,detail,White: Gypsy or Irish Traveller,6380,0.001117816844
+RYF,detail,White: Irish,31743,0.005561576816
+RYF,detail,White: Other White,257960,0.04519624343
+RYF,detail,White: Roma,5762,0.001009539288
+RYF,group,"Asian, Asian British or Asian Welsh",159318,0.02791353354
+RYF,group,"Black, Black British, Black Welsh, Caribbean or African",69716,0.01221468951
+RYF,group,Mixed or Multiple ethnic groups,114219,0.02001190002
+RYF,group,Other ethnic group,48775,0.008545692253
+RYF,group,White,5315526,0.9313141847

@@ -1,0 +1,9 @@
+service_code,from,to,measures,note
+RRU,2020-08-19,2022-09-22,c1,"Category 1 times were under-reported. NHS England says the mean should be about 54 seconds longer."
+RRU,2022-09-23,2022-11-30,all,"No London response times for October and November 2022. September 2022 covers 1 to 22 September only."
+RX6,2026-10-07,,all,"NHS England expects real times to be about 30 to 60 seconds slower than shown from 7 October 2026."
+RYF,2026-10-07,,all,"A new dispatch system started on 7 October 2026. Times from then are under review."
+RX9,2023-11-08,2023-11-15,all,"Control rooms changed how they sort calls (to NHS Pathways) in November 2023."
+RX7,2022-03-29,2022-08-09,all,"Control rooms changed how they sort calls (to NHS Pathways) between March and August 2022."
+RX8,2025-06-20,2025-10-06,all,"Control rooms changed how they sort calls (to NHS Pathways) between June and October 2025."
+R1F,2018-04-01,2018-10-09,all,"Until 9 October 2018 the service still worked to the older call categories, so times are not fully comparable."

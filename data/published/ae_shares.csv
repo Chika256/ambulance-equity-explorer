@@ -1,0 +1,185 @@
+breakdown,area,category,share,attendances,months
+Chief Complaint,East of England,Airway / breathing,0.05596844067,2704905,12
+Chief Complaint,East of England,Circulation / chest,0.08951608337,2704905,12
+Chief Complaint,East of England,Drug and Alcohol,0.00552799285,2704905,12
+Chief Complaint,East of England,Environmental,0.004488563924,2704905,12
+Chief Complaint,East of England,Eye,0.01937940926,2704905,12
+Chief Complaint,East of England,Gastrointestinal,0.1188204344,2704905,12
+Chief Complaint,East of England,General,0.09343932781,2704905,12
+Chief Complaint,East of England,Genitourinary,0.03193629037,2704905,12
+Chief Complaint,East of England,Head and neck,0.04924875901,2704905,12
+Chief Complaint,East of England,Injury,0.1195299162,2704905,12
+Chief Complaint,East of England,Musculoskeletal,0.04385234084,2704905,12
+Chief Complaint,East of England,Neurological,0.07644886715,2704905,12
+Chief Complaint,East of England,ObGyn,0.00707948098,2704905,12
+Chief Complaint,East of England,Psychosocial / Behaviour change,0.01281373468,2704905,12
+Chief Complaint,East of England,Skin,0.06527869537,2704905,12
+Chief Complaint,East of England,Unknown,0.2066302197,2704905,12
+Chief Complaint,England,Airway / breathing,0.05183402483,27035822,12
+Chief Complaint,England,Circulation / chest,0.07831692912,27035822,12
+Chief Complaint,England,Drug and Alcohol,0.005876909605,27035822,12
+Chief Complaint,England,Environmental,0.004696235417,27035822,12
+Chief Complaint,England,Eye,0.02836423191,27035822,12
+Chief Complaint,England,Gastrointestinal,0.09914386541,27035822,12
+Chief Complaint,England,General,0.07478393562,27035822,12
+Chief Complaint,England,Genitourinary,0.02817614893,27035822,12
+Chief Complaint,England,Head and neck,0.04696701396,27035822,12
+Chief Complaint,England,Injury,0.1082285742,27035822,12
+Chief Complaint,England,Musculoskeletal,0.04094557118,27035822,12
+Chief Complaint,England,Neurological,0.06371986483,27035822,12
+Chief Complaint,England,ObGyn,0.006269275611,27035822,12
+Chief Complaint,England,Psychosocial / Behaviour change,0.01233722651,27035822,12
+Chief Complaint,England,Skin,0.06839928095,27035822,12
+Chief Complaint,England,Unknown,0.281956628,27035822,12
+Chief Complaint,London,Airway / breathing,0.04441506943,4950620,12
+Chief Complaint,London,Circulation / chest,0.07516055646,4950620,12
+Chief Complaint,London,Drug and Alcohol,0.006659638692,4950620,12
+Chief Complaint,London,Environmental,0.002084347314,4950620,12
+Chief Complaint,London,Eye,0.03047850613,4950620,12
+Chief Complaint,London,Gastrointestinal,0.1057021751,4950620,12
+Chief Complaint,London,General,0.07887982394,4950620,12
+Chief Complaint,London,Genitourinary,0.0289634058,4950620,12
+Chief Complaint,London,Head and neck,0.04829759626,4950620,12
+Chief Complaint,London,Injury,0.06156750508,4950620,12
+Chief Complaint,London,Musculoskeletal,0.03763975926,4950620,12
+Chief Complaint,London,Neurological,0.05876322915,4950620,12
+Chief Complaint,London,ObGyn,0.003766313714,4950620,12
+Chief Complaint,London,Psychosocial / Behaviour change,0.01151400107,4950620,12
+Chief Complaint,London,Skin,0.06442378864,4950620,12
+Chief Complaint,London,Unknown,0.3416627414,4950620,12
+Chief Complaint,Midlands,Airway / breathing,0.05579032785,5127970,12
+Chief Complaint,Midlands,Circulation / chest,0.08418257166,5127970,12
+Chief Complaint,Midlands,Drug and Alcohol,0.006214634543,5127970,12
+Chief Complaint,Midlands,Environmental,0.004508887142,5127970,12
+Chief Complaint,Midlands,Eye,0.03069387214,5127970,12
+Chief Complaint,Midlands,Gastrointestinal,0.09779507788,5127970,12
+Chief Complaint,Midlands,General,0.07629879777,5127970,12
+Chief Complaint,Midlands,Genitourinary,0.02887842879,5127970,12
+Chief Complaint,Midlands,Head and neck,0.05021831865,5127970,12
+Chief Complaint,Midlands,Injury,0.1309929216,5127970,12
+Chief Complaint,Midlands,Musculoskeletal,0.04441832723,5127970,12
+Chief Complaint,Midlands,Neurological,0.06571397083,5127970,12
+Chief Complaint,Midlands,ObGyn,0.008633274863,5127970,12
+Chief Complaint,Midlands,Psychosocial / Behaviour change,0.01281718,5127970,12
+Chief Complaint,Midlands,Skin,0.07204651344,5127970,12
+Chief Complaint,Midlands,Unknown,0.2308049042,5127970,12
+Chief Complaint,North East and Yorkshire,Airway / breathing,0.05947746563,4190975,12
+Chief Complaint,North East and Yorkshire,Circulation / chest,0.07620165582,4190975,12
+Chief Complaint,North East and Yorkshire,Drug and Alcohol,0.007395196106,4190975,12
+Chief Complaint,North East and Yorkshire,Environmental,0.006200332619,4190975,12
+Chief Complaint,North East and Yorkshire,Eye,0.02508266644,4190975,12
+Chief Complaint,North East and Yorkshire,Gastrointestinal,0.1005299018,4190975,12
+Chief Complaint,North East and Yorkshire,General,0.07630968331,4190975,12
+Chief Complaint,North East and Yorkshire,Genitourinary,0.02944483014,4190975,12
+Chief Complaint,North East and Yorkshire,Head and neck,0.05096402806,4190975,12
+Chief Complaint,North East and Yorkshire,Injury,0.137020427,4190975,12
+Chief Complaint,North East and Yorkshire,Musculoskeletal,0.04068802128,4190975,12
+Chief Complaint,North East and Yorkshire,Neurological,0.06350822947,4190975,12
+Chief Complaint,North East and Yorkshire,ObGyn,0.007240740281,4190975,12
+Chief Complaint,North East and Yorkshire,Psychosocial / Behaviour change,0.0122286456,4190975,12
+Chief Complaint,North East and Yorkshire,Skin,0.07671341156,4190975,12
+Chief Complaint,North East and Yorkshire,Unknown,0.2310799856,4190975,12
+Chief Complaint,North West,Airway / breathing,0.04991806398,3758640,12
+Chief Complaint,North West,Circulation / chest,0.07114671956,3758640,12
+Chief Complaint,North West,Drug and Alcohol,0.003810321819,3758640,12
+Chief Complaint,North West,Environmental,0.005528111764,3758640,12
+Chief Complaint,North West,Eye,0.02449140261,3758640,12
+Chief Complaint,North West,Gastrointestinal,0.07909738017,3758640,12
+Chief Complaint,North West,General,0.07431857986,3758640,12
+Chief Complaint,North West,Genitourinary,0.02158058566,3758640,12
+Chief Complaint,North West,Head and neck,0.03567500678,3758640,12
+Chief Complaint,North West,Injury,0.08639135086,3758640,12
+Chief Complaint,North West,Musculoskeletal,0.03860971961,3758640,12
+Chief Complaint,North West,Neurological,0.05424464008,3758640,12
+Chief Complaint,North West,ObGyn,0.006824557021,3758640,12
+Chief Complaint,North West,Psychosocial / Behaviour change,0.0113945475,3758640,12
+Chief Complaint,North West,Skin,0.05326279758,3758640,12
+Chief Complaint,North West,Unknown,0.3837142171,3758640,12
+Chief Complaint,South East,Airway / breathing,0.04816588391,3943110,12
+Chief Complaint,South East,Circulation / chest,0.06990792331,3943110,12
+Chief Complaint,South East,Drug and Alcohol,0.004994237543,3943110,12
+Chief Complaint,South East,Environmental,0.004436651019,3943110,12
+Chief Complaint,South East,Eye,0.03353796724,3943110,12
+Chief Complaint,South East,Gastrointestinal,0.09811159681,3943110,12
+Chief Complaint,South East,General,0.06536263216,3943110,12
+Chief Complaint,South East,Genitourinary,0.02933756895,3943110,12
+Chief Complaint,South East,Head and neck,0.04489192769,3943110,12
+Chief Complaint,South East,Injury,0.1042192569,3943110,12
+Chief Complaint,South East,Musculoskeletal,0.0418328672,3943110,12
+Chief Complaint,South East,Neurological,0.06501553342,3943110,12
+Chief Complaint,South East,ObGyn,0.005804655082,3943110,12
+Chief Complaint,South East,Psychosocial / Behaviour change,0.01291563652,3943110,12
+Chief Complaint,South East,Skin,0.06930686894,3943110,12
+Chief Complaint,South East,Unknown,0.3021241899,3943110,12
+Chief Complaint,South West,Airway / breathing,0.04980594519,2359640,12
+Chief Complaint,South West,Circulation / chest,0.08862568379,2359640,12
+Chief Complaint,South West,Drug and Alcohol,0.006117356885,2359640,12
+Chief Complaint,South West,Environmental,0.007086297062,2359640,12
+Chief Complaint,South West,Eye,0.03246621497,2359640,12
+Chief Complaint,South West,Gastrointestinal,0.0969925851,2359640,12
+Chief Complaint,South West,General,0.05539686372,2359640,12
+Chief Complaint,South West,Genitourinary,0.02701102329,2359640,12
+Chief Complaint,South West,Head and neck,0.04886884249,2359640,12
+Chief Complaint,South West,Injury,0.1339845362,2359640,12
+Chief Complaint,South West,Musculoskeletal,0.03962500148,2359640,12
+Chief Complaint,South West,Neurological,0.06849619603,2359640,12
+Chief Complaint,South West,ObGyn,0.003454970038,2359640,12
+Chief Complaint,South West,Psychosocial / Behaviour change,0.01329432519,2359640,12
+Chief Complaint,South West,Skin,0.08013691983,2359640,12
+Chief Complaint,South West,Unknown,0.2486515702,2359640,12
+Ethnicity,East of England,Any Asian Background,0.05827505273,2704905,12
+Ethnicity,East of England,Any Black Background,0.02869011703,2704905,12
+Ethnicity,East of England,Any Mixed Background,0.02070061684,2704905,12
+Ethnicity,East of England,Any Other Ethnic Group,0.02546590768,2704905,12
+Ethnicity,East of England,Any White Background,0.7078888706,2704905,12
+Ethnicity,East of England,Not Stated,0.04824177947,2704905,12
+Ethnicity,East of England,Unknown,0.1107715709,2704905,12
+Ethnicity,England,Any Asian Background,0.08715076116,27035822,12
+Ethnicity,England,Any Black Background,0.04424166421,27035822,12
+Ethnicity,England,Any Mixed Background,0.02179434167,27035822,12
+Ethnicity,England,Any Other Ethnic Group,0.03876156491,27035822,12
+Ethnicity,England,Any White Background,0.6459972006,27035822,12
+Ethnicity,England,Not Stated,0.07537714984,27035822,12
+Ethnicity,England,Unknown,0.08670285842,27035822,12
+Ethnicity,London,Any Asian Background,0.1688421413,4950620,12
+Ethnicity,London,Any Black Background,0.1235496916,4950620,12
+Ethnicity,London,Any Mixed Background,0.03535871487,4950620,12
+Ethnicity,London,Any Other Ethnic Group,0.09887070246,4950620,12
+Ethnicity,London,Any White Background,0.3801771191,4950620,12
+Ethnicity,London,Not Stated,0.09211429579,4950620,12
+Ethnicity,London,Unknown,0.1010877301,4950620,12
+Ethnicity,Midlands,Any Asian Background,0.09790368986,5127970,12
+Ethnicity,Midlands,Any Black Background,0.03724655643,5127970,12
+Ethnicity,Midlands,Any Mixed Background,0.0218648357,5127970,12
+Ethnicity,Midlands,Any Other Ethnic Group,0.02350467787,5127970,12
+Ethnicity,Midlands,Any White Background,0.6093507972,5127970,12
+Ethnicity,Midlands,Not Stated,0.07512382473,5127970,12
+Ethnicity,Midlands,Unknown,0.1349884385,5127970,12
+Ethnicity,North East and Yorkshire,Any Asian Background,0.06324964203,4190975,12
+Ethnicity,North East and Yorkshire,Any Black Background,0.01952251242,4190975,12
+Ethnicity,North East and Yorkshire,Any Mixed Background,0.01522840687,4190975,12
+Ethnicity,North East and Yorkshire,Any Other Ethnic Group,0.02625463609,4190975,12
+Ethnicity,North East and Yorkshire,Any White Background,0.7648647155,4190975,12
+Ethnicity,North East and Yorkshire,Not Stated,0.04568994816,4190975,12
+Ethnicity,North East and Yorkshire,Unknown,0.06522411456,4190975,12
+Ethnicity,North West,Any Asian Background,0.08376585081,3758640,12
+Ethnicity,North West,Any Black Background,0.0279451529,3758640,12
+Ethnicity,North West,Any Mixed Background,0.01881774112,3758640,12
+Ethnicity,North West,Any Other Ethnic Group,0.03575181369,3758640,12
+Ethnicity,North West,Any White Background,0.7239115211,3758640,12
+Ethnicity,North West,Not Stated,0.07586448463,3758640,12
+Ethnicity,North West,Unknown,0.03391038062,3758640,12
+Ethnicity,South East,Any Asian Background,0.05862887099,3943110,12
+Ethnicity,South East,Any Black Background,0.02442891525,3943110,12
+Ethnicity,South East,Any Mixed Background,0.01903974693,3943110,12
+Ethnicity,South East,Any Other Ethnic Group,0.02373036334,3943110,12
+Ethnicity,South East,Any White Background,0.6891748961,3943110,12
+Ethnicity,South East,Not Stated,0.1156064325,3943110,12
+Ethnicity,South East,Unknown,0.06942508667,3943110,12
+Ethnicity,South West,Any Asian Background,0.02088578576,2359640,12
+Ethnicity,South West,Any Black Background,0.01387114708,2359640,12
+Ethnicity,South West,Any Mixed Background,0.01542949602,2359640,12
+Ethnicity,South West,Any Other Ethnic Group,0.01319712159,2359640,12
+Ethnicity,South West,Any White Background,0.8053047721,2359640,12
+Ethnicity,South West,Not Stated,0.0564454332,2359640,12
+Ethnicity,South West,Unknown,0.07486865263,2359640,12
