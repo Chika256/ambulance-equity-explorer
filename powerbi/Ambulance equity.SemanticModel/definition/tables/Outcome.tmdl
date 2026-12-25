@@ -1,18 +1,15 @@
 /// The response time and clinical measures, with the names used on the live dashboard.
 table Outcome
-	lineageTag: 5baf2236-a5ea-445f-8207-fab65c7c2fbb
 
 	column Key
 		dataType: string
-		isHidden
 		isKey
-		lineageTag: da248c29-9a79-4840-a87a-92e48ee5c06d
+		isHidden
 		summarizeBy: none
 		sourceColumn: Key
 
 	column Outcome
 		dataType: string
-		lineageTag: 2ce2556c-1db3-4983-babd-90cd74f6584c
 		summarizeBy: none
 		sourceColumn: Outcome
 		sortByColumn: Order
@@ -20,21 +17,18 @@ table Outcome
 	column Format
 		dataType: string
 		isHidden
-		lineageTag: 82ce54af-33df-4304-98d7-3a89dfa0f4fb
 		summarizeBy: none
 		sourceColumn: Format
 
 	column Note
 		dataType: string
 		isHidden
-		lineageTag: 4e4d304b-09ba-442d-8f30-dccc53cc0c81
 		summarizeBy: none
 		sourceColumn: Note
 
 	column Order
 		dataType: int64
 		isHidden
-		lineageTag: b6d64697-9d9a-4890-9901-b6bbb8c211f7
 		summarizeBy: none
 		sourceColumn: Order
 

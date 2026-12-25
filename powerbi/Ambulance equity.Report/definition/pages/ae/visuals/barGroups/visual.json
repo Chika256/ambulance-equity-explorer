@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "barGroups",
   "position": {
     "x": 24,
     "y": 176,
     "z": 5000,
-    "height": 224,
+    "height": 228,
     "width": 608,
     "tabOrder": 5000
   },
@@ -67,7 +67,8 @@
             },
             "direction": "Descending"
           }
-        ]
+        ],
+        "isDefaultSort": false
       }
     },
     "objects": {
@@ -121,6 +122,13 @@
               "expr": {
                 "Literal": {
                   "Value": "40L"
+                }
+              }
+            },
+            "preferredCategoryWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
                 }
               }
             }

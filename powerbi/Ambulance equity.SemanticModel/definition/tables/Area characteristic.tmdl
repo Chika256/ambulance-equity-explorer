@@ -1,18 +1,15 @@
 /// What each service's area is like: deprivation, rurality, demand, handovers and census ethnic groups.
 table 'Area characteristic'
-	lineageTag: d49c59be-80c6-4d75-baff-3ebf9425813c
 
 	column Key
 		dataType: string
-		isHidden
 		isKey
-		lineageTag: 26c644b3-5126-419d-bcdd-24fc0c56053f
+		isHidden
 		summarizeBy: none
 		sourceColumn: Key
 
 	column Characteristic
 		dataType: string
-		lineageTag: 130ab5b2-1340-4eed-ba72-a6ce73a3371e
 		summarizeBy: none
 		sourceColumn: Characteristic
 		sortByColumn: Order
@@ -20,14 +17,12 @@ table 'Area characteristic'
 	column Format
 		dataType: string
 		isHidden
-		lineageTag: 3ddd9dc5-d4ad-45b2-8c86-97d960d65a8e
 		summarizeBy: none
 		sourceColumn: Format
 
 	column Order
 		dataType: int64
 		isHidden
-		lineageTag: cc69141d-a53c-44ac-ac6e-89ba058570f2
 		summarizeBy: none
 		sourceColumn: Order
 

@@ -1,11 +1,11 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "barMissing",
   "position": {
     "x": 24,
-    "y": 412,
+    "y": 416,
     "z": 6000,
-    "height": 264,
+    "height": 260,
     "width": 608,
     "tabOrder": 6000
   },
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "A&E attendances"
+                      "Entity": "A&E region"
                     }
                   },
-                  "Property": "area"
+                  "Property": "Region label"
                 }
               },
-              "queryRef": "A&E attendances.area",
-              "nativeQueryRef": "area",
+              "queryRef": "A&E region.Region label",
+              "nativeQueryRef": "Region label",
               "active": true
             }
           ]
@@ -39,14 +39,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "A&E attendances"
+                      "Entity": "A&E region"
                     }
                   },
-                  "Property": "No ethnic group recorded"
+                  "Property": "Not recorded"
                 }
               },
-              "queryRef": "A&E attendances.No ethnic group recorded",
-              "nativeQueryRef": "No ethnic group recorded",
+              "queryRef": "A&E region.Not recorded",
+              "nativeQueryRef": "Not recorded",
               "displayName": "No ethnic group recorded"
             }
           ]
@@ -59,15 +59,16 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "A&E attendances"
+                    "Entity": "A&E region"
                   }
                 },
-                "Property": "No ethnic group recorded"
+                "Property": "Not recorded"
               }
             },
             "direction": "Descending"
           }
-        ]
+        ],
+        "isDefaultSort": false
       }
     },
     "objects": {
@@ -121,6 +122,13 @@
               "expr": {
                 "Literal": {
                   "Value": "40L"
+                }
+              }
+            },
+            "preferredCategoryWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
                 }
               }
             }
@@ -193,10 +201,10 @@
                     "Measure": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "A&E attendances"
+                          "Entity": "A&E region"
                         }
                       },
-                      "Property": "Area colour"
+                      "Property": "Region colour"
                     }
                   }
                 }
@@ -260,7 +268,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Where is ethnic group missing most?'"
+                  "Value": "'How often is ethnic group not recorded?'"
                 }
               }
             },
@@ -268,6 +276,19 @@
               "expr": {
                 "Literal": {
                   "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bar chart of the share of visits with no ethnic group recorded, by region'"
                 }
               }
             }
@@ -286,8 +307,13 @@
             },
             "text": {
               "expr": {
-                "Literal": {
-                  "Value": "'Every region, whichever area is chosen above. Grey: England'"
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "A&E region"
+                    }
+                  },
+                  "Property": "Not recorded in words"
                 }
               }
             },
@@ -308,17 +334,11 @@
                   }
                 }
               }
-            }
-          }
-        }
-      ],
-      "general": [
-        {
-          "properties": {
-            "altText": {
+            },
+            "titleWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bar chart of the share of visits with no ethnic group recorded, by region'"
+                  "Value": "true"
                 }
               }
             }

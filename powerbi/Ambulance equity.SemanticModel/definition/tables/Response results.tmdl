@@ -1,6 +1,5 @@
 /// Average and 9-in-10 response times per service, for the latest 12 months. Averages come from the source counts, so they never add up across services.
 table 'Response results'
-	lineageTag: 8e8c4fcc-a431-4b85-b2bf-9449701ade17
 
 	/// The chosen measure. Blank when it rests on fewer than 30 patients.
 	measure Result =
@@ -12,20 +11,16 @@ table 'Response results'
 			            && ( ISBLANK ( Patients ) || Patients >= 30 ),
 			        SUM ( 'Response results'[value] ) + SUM ( 'Clinical results'[value] )
 			    )
-		lineageTag: 03c55a26-7520-4faf-89ec-347a35e03167
-
 		formatStringDefinition = SELECTEDVALUE ( Outcome[Format], "0.0" )
 
 	/// The same measure for England as a whole.
-	measure 'England result' = CALCULATE ( [Result], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
-		lineageTag: d9804dea-b757-427e-97d5-f3493c4276f3
-
+	measure 'England result' =
+			CALCULATE ( [Result], REMOVEFILTERS ( Service ), Service[Service code] = "ENG" )
 		formatStringDefinition = SELECTEDVALUE ( Outcome[Format], "0.0" )
 
 	/// The chosen measure, without the England row.
-	measure 'Service result' = IF ( SELECTEDVALUE ( Service[Kind] ) = "Service", [Result] )
-		lineageTag: 9446e1d0-f1ec-469c-9763-2d7791fa9646
-
+	measure 'Service result' =
+			IF ( SELECTEDVALUE ( Service[Kind] ) = "Service", [Result] )
 		formatStringDefinition = SELECTEDVALUE ( Outcome[Format], "0.0" )
 
 	/// Service with the lowest figure.
@@ -36,7 +31,6 @@ table 'Response results'
 			RETURN
 			    CONCATENATEX ( First, Service[Service] & ": " & FORMAT ( [@result], SELECTEDVALUE ( Outcome[Format], "0.0" ) ), ", " )
 		formatString: General
-		lineageTag: dd013410-b328-4592-943c-dd90836e1eeb
 
 	/// Service with the highest figure.
 	measure 'Highest service' =
@@ -46,22 +40,21 @@ table 'Response results'
 			RETURN
 			    CONCATENATEX ( First, Service[Service] & ": " & FORMAT ( [@result], SELECTEDVALUE ( Outcome[Format], "0.0" ) ), ", " )
 		formatString: General
-		lineageTag: 10506ca3-f5a3-4dfc-877d-1b26e8560bc4
 
 	/// Average response to life-threatening calls.
-	measure 'Category 1 average (min)' = CALCULATE ( [Result], REMOVEFILTERS ( Outcome ), Outcome[Key] = "c1_mean_min" )
+	measure 'Category 1 average (min)' =
+			CALCULATE ( [Result], REMOVEFILTERS ( Outcome ), Outcome[Key] = "c1_mean_min" )
 		formatString: 0.0
-		lineageTag: 8eebb2e4-b59f-4f95-9881-7ced2785c14e
 
 	/// Average response to emergency calls.
-	measure 'Category 2 average (min)' = CALCULATE ( [Result], REMOVEFILTERS ( Outcome ), Outcome[Key] = "c2_mean_min" )
+	measure 'Category 2 average (min)' =
+			CALCULATE ( [Result], REMOVEFILTERS ( Outcome ), Outcome[Key] = "c2_mean_min" )
 		formatString: 0.0
-		lineageTag: 8da54b83-1f73-4627-b9af-9bad41b4b10b
 
 	/// Heading for charts of the chosen measure.
-	measure 'Outcome title' = SELECTEDVALUE ( Outcome[Outcome], "Choose one measure" )
+	measure 'Outcome title' =
+			SELECTEDVALUE ( Outcome[Outcome], "Choose one measure" )
 		formatString: General
-		lineageTag: 07935058-c544-4263-b260-402d4c123e75
 
 	/// Period, notes and any service left out.
 	measure 'Outcome note' =
@@ -73,26 +66,22 @@ table 'Response results'
 			RETURN
 			    SELECTEDVALUE ( Outcome[Note], "" ) & IF ( LeftOut <> "", " Left out, fewer than 30 patients: " & LeftOut & "." )
 		formatString: General
-		lineageTag: e8ef03e9-4bb3-4024-8622-36ee6aba3b8e
 
-	column service_code
+	column 'service_code'
 		dataType: string
 		isHidden
-		lineageTag: 1c650561-4665-419d-a1bb-11f51671850b
 		summarizeBy: none
 		sourceColumn: service_code
 
 	column measure
 		dataType: string
 		isHidden
-		lineageTag: f0e3c04d-444f-4ce7-97d2-38a3386cf9af
 		summarizeBy: none
 		sourceColumn: measure
 
 	column value
 		dataType: double
 		isHidden
-		lineageTag: 7cf8c504-aac1-472c-bc9a-6d85d0f6bdc9
 		summarizeBy: none
 		sourceColumn: value
 

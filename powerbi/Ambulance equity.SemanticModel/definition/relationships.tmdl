@@ -1,5 +1,5 @@
 relationship 4f8fff70-c447-5efa-99ac-ef6839cad3a3
-	fromColumn: 'Response results'.service_code
+	fromColumn: 'Response results'.'service_code'
 	toColumn: Service.'Service code'
 
 relationship 021fe832-46c9-5f97-bf24-7da08eaa5110
@@ -7,7 +7,7 @@ relationship 021fe832-46c9-5f97-bf24-7da08eaa5110
 	toColumn: Outcome.Key
 
 relationship 5489f7b5-728b-51d4-a9fc-d213d1bdcbf0
-	fromColumn: 'Clinical results'.service_code
+	fromColumn: 'Clinical results'.'service_code'
 	toColumn: Service.'Service code'
 
 relationship de7cea2b-cac8-5627-9b9e-3cfeea1ded44
@@ -15,7 +15,7 @@ relationship de7cea2b-cac8-5627-9b9e-3cfeea1ded44
 	toColumn: Outcome.Key
 
 relationship 2c74c532-46ad-5af1-94f5-b74417c64786
-	fromColumn: 'Area profile'.service_code
+	fromColumn: 'Area profile'.'service_code'
 	toColumn: Service.'Service code'
 
 relationship cc120336-ce04-5c91-9b2e-f85f24000694
@@ -23,15 +23,15 @@ relationship cc120336-ce04-5c91-9b2e-f85f24000694
 	toColumn: 'Area characteristic'.Key
 
 relationship 7bc35f63-742b-5979-b0c4-133f1a3cd3bc
-	fromColumn: 'Area ethnicity'.service_code
+	fromColumn: 'Area ethnicity'.'service_code'
 	toColumn: Service.'Service code'
 
 relationship 073fe925-c29b-58b3-ad42-a6b3fcfae290
-	fromColumn: 'Area ethnicity'.ethnic_group
+	fromColumn: 'Area ethnicity'.'ethnic_group'
 	toColumn: 'Area characteristic'.Key
 
 relationship 8c56721a-dbd9-5709-9843-3b3d6ef83e90
-	fromColumn: 'Monthly response'.service_code
+	fromColumn: 'Monthly response'.'service_code'
 	toColumn: Service.'Service code'
 
 relationship d19a2cae-e9c9-58f1-9b23-421a90374c5a
@@ -39,6 +39,6 @@ relationship d19a2cae-e9c9-58f1-9b23-421a90374c5a
 	toColumn: Calendar.Month
 
 relationship 6099d53f-0bb5-57a5-a764-98da0441094d
-	fromColumn: 'Known breaks'.service_code
+	fromColumn: 'Known breaks'.'service_code'
 	toColumn: Service.'Service code'
 

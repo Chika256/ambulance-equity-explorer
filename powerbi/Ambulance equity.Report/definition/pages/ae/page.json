@@ -4,12 +4,5 @@
   "displayName": "A&E records",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280,
-  "visualInteractions": [
-    {
-      "source": "slicerRegion",
-      "target": "barMissing",
-      "type": "NoFilter"
-    }
-  ]
+  "width": 1280
 }

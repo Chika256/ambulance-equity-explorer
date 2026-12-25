@@ -1,32 +1,27 @@
 /// Census 2021 share of residents in each broad ethnic group, under the census's own names.
 table 'Area ethnicity'
-	lineageTag: 25cec2f0-1b2f-4cf9-8693-c573b15f3c46
 
-	column service_code
+	column 'service_code'
 		dataType: string
 		isHidden
-		lineageTag: af801df1-f059-4fff-a4e4-387624f6cba3
 		summarizeBy: none
 		sourceColumn: service_code
 
 	column level
 		dataType: string
 		isHidden
-		lineageTag: 4d2e65a7-8d62-4d52-9245-fcb29d2739d4
 		summarizeBy: none
 		sourceColumn: level
 
-	column ethnic_group
+	column 'ethnic_group'
 		dataType: string
 		isHidden
-		lineageTag: ef440ac0-961f-4592-a62f-d4c4bdc0c677
 		summarizeBy: none
 		sourceColumn: ethnic_group
 
 	column share
 		dataType: double
 		isHidden
-		lineageTag: da96c1b0-6f7a-4f4e-8fde-85437acaf76e
 		summarizeBy: none
 		sourceColumn: share
 

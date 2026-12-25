@@ -1,13 +1,11 @@
 /// One row per month, from April 2018 to November 2026.
 table Calendar
-	lineageTag: 5c2cbfbd-29a0-46a4-a6b6-dbe07030c48f
 	dataCategory: Time
 
 	column Month
 		dataType: dateTime
 		isKey
 		formatString: mmm yyyy
-		lineageTag: 0add9b29-8b00-4783-ac21-40f780d185e5
 		summarizeBy: none
 		sourceColumn: Month
 

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "scatter",
   "position": {
     "x": 24,
@@ -47,7 +47,6 @@
               },
               "queryRef": "Area profile.Service characteristic",
               "nativeQueryRef": "Service characteristic",
-              "active": true,
               "displayName": "Area characteristic"
             }
           ]

@@ -1,0 +1,58 @@
+/// The same areas again, with no link to the A&E table, so a chart can show every region while one is chosen.
+table 'A&E region'
+
+	/// Share of visits with no ethnic group recorded, for each region on a chart.
+	measure 'Not recorded' =
+			VAR ThisRegion = SELECTEDVALUE ( 'A&E region'[Region] )
+			RETURN
+			    CALCULATE ( [No ethnic group recorded], REMOVEFILTERS ( 'A&E attendances'[area] ), 'A&E attendances'[area] = ThisRegion )
+		formatString: 0.0%
+
+	/// Blue for the chosen area, dark grey for England, light grey for the rest.
+	measure 'Region colour' =
+			SWITCH (
+			    SELECTEDVALUE ( 'A&E region'[Region] ),
+			    SELECTEDVALUE ( 'A&E attendances'[area] ), "#257DE0",
+			    "England", "#6B6B6B",
+			    "#B8B8B8"
+			)
+		formatString: General
+
+	/// Says what the chosen bar means.
+	measure 'Not recorded in words' =
+			VAR Area = SELECTEDVALUE ( 'A&E attendances'[area] )
+			VAR Share = [No ethnic group recorded]
+			VAR England = CALCULATE ( [No ethnic group recorded], REMOVEFILTERS ( 'A&E attendances'[area] ), 'A&E attendances'[area] = "England" )
+			VAR Place = SWITCH ( Area, "England", "Across England", "London", "In London", "In the " & Area )
+			RETURN
+			    Place & ", " & FORMAT ( Share, "0.0%" ) & " of A&E visits (about 1 in " & FORMAT ( DIVIDE ( 1, Share ), "0" ) & ") have no ethnic group recorded."
+			        & IF ( Area <> "England", " The figure for England is " & FORMAT ( England, "0.0%" ) & "." )
+			        & " Blue is the area you picked. A higher figure means less complete records, not worse care." 
+		formatString: General
+
+	column Region
+		dataType: string
+		isKey
+		isHidden
+		summarizeBy: none
+		sourceColumn: Region
+
+	column 'Region label'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region label
+
+	partition 'A&E region' = m
+		mode: import
+		source =
+				let
+				    AreasSource = Csv.Document(Web.Contents(DataUrl, [RelativePath="data/published/ae_shares.csv"]), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    AreasHeaders = Table.PromoteHeaders(AreasSource, [PromoteAllScalars=true]),
+				    AreasColumns = Table.SelectColumns(AreasHeaders, {"area"}),
+				    Areas = Table.TransformColumnTypes(AreasColumns, {{"area", type text}}, "en-GB"),
+				    Unique = Table.Distinct(Areas),
+				    Renamed = Table.RenameColumns(Unique, {{"area", "Region"}}),
+				    Labelled = Table.AddColumn(Renamed, "Region label", each if [Region] = "England" then "England (all regions)" else [Region], type text)
+				in
+				    Labelled
+

@@ -41,9 +41,11 @@ flowchart LR
     A --> E
     D[Calendar] --> M
     X[A&E attendances]
+    Y[A&E region]
 ```
 
-A&E attendances stands alone, because its regions are not ambulance service areas.
+The A&E tables stand apart, because their regions are not ambulance service areas. A&E region has no link to
+A&E attendances, so one chart can show every region while another area is chosen.
 
 ## Decisions in the measures
 

@@ -1,4 +1,3 @@
 /// Address of the project files. Change it to load another copy.
 expression DataUrl = "https://raw.githubusercontent.com/Chika256/ambulance-equity-explorer/main/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
-	lineageTag: 74798a04-8ebe-4e29-b6c9-ebf32694e9e9
 
