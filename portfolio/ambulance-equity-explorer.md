@@ -30,11 +30,11 @@ show that anyone was treated differently because of their ethnicity.
 ## Architecture
 
 <ol class="flow">
-  <li><strong>Public files</strong> from NHS England, ONS, Nomis and MHCLG</li>
-  <li><strong>Area mapping</strong> gives each neighbourhood one ambulance service</li>
-  <li><strong>DuckDB and SQL</strong> clean the data and calculate each measure</li>
-  <li><strong>Small published files</strong> with tests on every total and share</li>
-  <li><strong>Streamlit dashboard</strong> with a map, trends and an A&amp;E page</li>
+  <li><strong>Public files</strong> From NHS England, ONS, Nomis and MHCLG</li>
+  <li><strong>Area mapping</strong> Gives each neighbourhood one ambulance service</li>
+  <li><strong>DuckDB and SQL</strong> Clean the data and calculate each measure</li>
+  <li><strong>Small published files</strong> With tests on every total and share</li>
+  <li><strong>Streamlit dashboard</strong> With a map, trends and an A&amp;E page</li>
 </ol>
 
 ## Hardest part
