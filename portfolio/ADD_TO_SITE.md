@@ -1,3 +1,4 @@
 - `portfolio/ambulance-equity-explorer.md` -> `Chika256.github.io/src/content/projects/ambulance-equity-explorer.md`
 - `portfolio/ambulance-equity-explorer.png` -> `Chika256.github.io/src/assets/projects/ambulance-equity-explorer.png`, then set `image` to `"../../assets/projects/ambulance-equity-explorer.png"` and add `imageAlt`
+- `docs/powerbi/*.png` -> `Chika256.github.io/src/assets/projects/`, as `ambulance-powerbi-compare.png`, `-service.png`, `-areas.png` and `-ae.png`, then point the four Power BI images at them
 - then commit and push the portfolio repo.

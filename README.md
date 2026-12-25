@@ -37,6 +37,22 @@ question properly.
 4. **Show** (`app.py`, `views/`): a Streamlit dashboard with a map, trends, a labelled scatter and a
    separate A&E page.
 
+## Power BI report
+
+The [`powerbi`](powerbi/README.md) folder holds a four-page Power BI version, as a `.pbix` file and as a
+text-based Power BI project. Its figures match the live dashboard.
+
+| Compare services | One service |
+|---|---|
+| [![Compare services page](docs/powerbi/compare-services.png)](docs/powerbi/compare-services.png) | [![One service page](docs/powerbi/one-service.png)](docs/powerbi/one-service.png) |
+
+| Type of area | A&E records |
+|---|---|
+| [![Type of area page](docs/powerbi/type-of-area.png)](docs/powerbi/type-of-area.png) | [![A&E records page](docs/powerbi/ae-records.png)](docs/powerbi/ae-records.png) |
+
+To explore it, [download the `.pbix` file](https://github.com/Chika256/ambulance-equity-explorer/raw/main/powerbi/ambulance-equity.pbix)
+and open it in Power BI Desktop, which is free on Windows.
+
 ## Run it
 
 ```
@@ -79,7 +95,7 @@ Contains OS data © Crown copyright and database right 2026.
 
 ## Stack
 
-Python, SQL, DuckDB, GeoPandas, Streamlit, Plotly, pytest, Ruff, GitHub Actions. The code is under the
+Python, SQL, DuckDB, GeoPandas, Streamlit, Plotly, Power BI, DAX, pytest, Ruff, GitHub Actions. The code is under the
 MIT licence.
 
 ## What I would do next
