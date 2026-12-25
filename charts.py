@@ -24,7 +24,7 @@ def base_layout(fig: go.Figure, height: int) -> go.Figure:
     return fig
 
 
-def scaled(values: pd.Series, measure: Measure) -> pd.Series:
+def scaled(values: pd.Series | float, measure: Measure) -> pd.Series | float:
     return values * 100 if measure.unit == "%" else values
 
 
@@ -135,8 +135,7 @@ def scatter(
 ) -> go.Figure:
     """One dot for each service, with dashed lines at the England figures."""
     xs, ys = scaled(table[x], across), scaled(table[y], up)
-    england_x = england[x] * 100 if across.unit == "%" else england[x]
-    england_y = england[y] * 100 if up.unit == "%" else england[y]
+    england_x, england_y = scaled(england[x], across), scaled(england[y], up)
     hover = [
         f"<b>{row.service}</b><br>{across.label}: {show(row_x, across.unit)}"
         f"<br>{up.label}: {show(row_y, up.unit)}<br>Rural: {show(row.share_rural, '%')}"
