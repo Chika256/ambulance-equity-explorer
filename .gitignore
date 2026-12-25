@@ -1,4 +1,5 @@
-data/
+data/*
+!data/published/
 .venv/
 __pycache__/
 .pytest_cache/

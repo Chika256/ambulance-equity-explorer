@@ -1,22 +1,18 @@
-"""Download the official area files: lookups, populations and boundaries.
+"""Download the official area files: lookups and boundaries.
 
     python -m ingest.areas
 
-Each file is written to data/raw once. Delete it to fetch it again. data/raw/sources.csv records
-the address, the date and a checksum.
+Files are handled as described in ingest/store.py.
 """
 
-import csv
-import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
-from pathlib import Path
 
 import pandas as pd
 import requests
 
-RAW = Path("data/raw")
+from ingest.store import save
+
 ONS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"
 PAGE = 1000
 
@@ -44,10 +40,6 @@ TABLES = {
     ),
 }
 BOUNDARIES = "LSOA_2021_EW_BSC_V4_RUC"
-IOD = (
-    "https://assets.publishing.service.gov.uk/media/691ded56d140bbbaa59a2a7d/"
-    "File_7_IoD2025_All_Ranks_Scores_Deciles_Population_Denominators.csv"
-)
 
 
 def query(service: str, **params) -> dict:
@@ -103,35 +95,10 @@ def fetch_boundaries() -> tuple[str, bytes]:
     return f"{ONS}/{BOUNDARIES}/FeatureServer/0", body
 
 
-def fetch_iod() -> tuple[str, bytes]:
-    response = requests.get(IOD, timeout=120)
-    response.raise_for_status()
-    return IOD, response.content
-
-
 def main() -> None:
-    RAW.mkdir(parents=True, exist_ok=True)
     jobs = {f"{name}.csv": (lambda name=name: fetch_table(name)) for name in TABLES}
-    jobs |= {"lsoa_boundaries.geojson": fetch_boundaries, "iod2025.csv": fetch_iod}
-    log = RAW / "sources.csv"
-    known = {row["file"]: row for row in csv.DictReader(log.open())} if log.exists() else {}
-    for name, job in jobs.items():
-        if (RAW / name).exists():
-            continue
-        url, body = job()
-        (RAW / name).write_bytes(body)
-        known[name] = {
-            "file": name,
-            "url": url,
-            "downloaded": date.today().isoformat(),
-            "licence": "Open Government Licence v3.0",
-            "sha256": hashlib.sha256(body).hexdigest(),
-        }
-        print(f"{name}: {len(body):,} bytes")
-    with log.open("w", newline="") as file:
-        writer = csv.DictWriter(file, ["file", "url", "downloaded", "licence", "sha256"])
-        writer.writeheader()
-        writer.writerows(known.values())
+    jobs["lsoa_boundaries.geojson"] = fetch_boundaries
+    save(jobs)
 
 
 if __name__ == "__main__":
