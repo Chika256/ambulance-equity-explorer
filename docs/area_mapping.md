@@ -1,12 +1,13 @@
 # Which ambulance service covers which area
 
-**Status: proposed, waiting for review. Not yet used in any analysis.**
+**Status: reviewed on 25 December 2026 and used throughout the project.**
 
-There is no official ready-made lookup from small areas to ambulance services, so this one is built
-from each service's own description of its area. It gives every one of England's 33,755 LSOAs (Census
+I found no official lookup from small areas to ambulance services, so this one is built from each
+service's own description of its area. NHS England does publish two coarser lookups, for NHS
+commissioning areas. I found them after building this one and used them to check it (see below). It gives every one of England's 33,755 LSOAs (Census
 2021 neighbourhoods) exactly one of the 11 services in NHS England's Ambulance Quality Indicators.
 
-![Map of the 11 proposed service areas with the three split local authorities marked](area_mapping.png)
+![Map of the 11 service areas with the three split local authorities marked](area_mapping.png)
 
 ## How it works
 
@@ -62,6 +63,34 @@ Somerset, Swindon and Wiltshire). This is the weakest part of the mapping.
 | Buckinghamshire, four LSOAs | South Central | The county is South Central, though these four are in a mostly East of England board. |
 | North Yorkshire, three LSOAs | Yorkshire | The county is Yorkshire, though these three are in the Lancashire and South Cumbria board. |
 | Isle of Wight | Isle of Wight NHS Trust | It [runs its own ambulance service](https://www.cqc.org.uk/provider/R1F/reports/AP28059/emergency-and-urgent-care) and reports separately. |
+
+## Checked against NHS England's own lookups
+
+Both are tabs in the [AmbSYS time series workbook](https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/).
+
+**2021 commissioning areas.** Of 33,755 LSOAs, 27,490 sit in an area whose code did not change between
+the 2020 file used here and the 2021 list, so they can be compared directly. 27,478 agree. The 12 that
+differ are:
+
+- Nine LSOAs in North Northamptonshire (17,165 people), which the list gives to East of England as part
+  of Cambridgeshire and Peterborough. I kept East Midlands, which says it covers Northamptonshire.
+- Three LSOAs in North Yorkshire (6,193 people), which the list gives to North West as part of Morecambe
+  Bay. I kept Yorkshire.
+
+**2026 integrated care boards.** This table shows which service answered Category 2 calls in each board.
+The mapping finds the same services in every board except two:
+
+- The three North Yorkshire LSOAs above.
+- **Hampshire and Isle of Wight**, where the table shows no South East Coast calls but the mapping gives
+  South East Coast 8.7% of people (Rushmoor and north-east Hart). I kept South East Coast, because an
+  [earlier edition](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/AmbSYS-Time-Series-until-20260228-LB32C.xlsx)
+  has a separate row for Frimley, the board that then included North East Hampshire. It gives South
+  Central 40% of calls there. The mapping gives South Central 57% of the people. If North East Hampshire
+  were South Central too, that would be 80%. The remaining gap may be because calls are not spread
+  evenly over people, but I cannot confirm that.
+
+The 2021 list also gives all of Frimley to South East Coast. The mapping gives East Berkshire to South
+Central, which lists Berkshire and answers every call in the 2026 Thames Valley row.
 
 ## Limits
 

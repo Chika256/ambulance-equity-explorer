@@ -1,4 +1,4 @@
-"""Draw the mapping for review: docs/area_mapping.png.
+"""Draw the mapping: docs/area_mapping.png.
 
 python -m mapping.draw
 """
@@ -50,7 +50,7 @@ def main() -> None:
             color="#c0392b",
             arrowprops={"arrowstyle": "-", "color": "#c0392b"},
         )
-    ax.set_title("Proposed ambulance service areas, built from LSOAs", loc="left", fontsize=13)
+    ax.set_title("Ambulance service areas, built from LSOAs", loc="left", fontsize=13)
     ax.set_axis_off()
     fig.text(0.02, 0.01, "Source: Office for National Statistics, Open Government Licence v3.0. "
              "Contains OS data © Crown copyright and database right 2026.", fontsize=7)  # fmt: skip
