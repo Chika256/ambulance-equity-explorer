@@ -99,14 +99,17 @@ def trend(monthly: pd.DataFrame, code: str, name: str, key: str) -> go.Figure:
     return fig
 
 
-def label_positions(x: pd.Series, y: pd.Series, names: pd.Series) -> list[str]:
-    """Pick a side for each label so that names do not sit on top of each other or of a point."""
+def label_positions(
+    x: pd.Series, y: pd.Series, names: pd.Series, line_x: float, line_y: float
+) -> list[str]:
+    """Pick a side for each label, away from other names and points and, if possible, the lines."""
 
-    def unit(values: pd.Series) -> list[float]:
-        spread = (values.max() - values.min()) or 1
-        return ((values - values.min()) / spread).tolist()
+    def unit(values: pd.Series, line: float) -> tuple[list[float], float]:
+        low, spread = values.min(), (values.max() - values.min()) or 1
+        return ((values - low) / spread).tolist(), (line - low) / spread
 
-    points = list(zip(unit(x), unit(y), strict=True))
+    (across, down_line), (up, over_line) = unit(x, line_x), unit(y, line_y)
+    points = list(zip(across, up, strict=True))
     sides = {"top center": (0, 0.05), "bottom center": (0, -0.05),
              "middle right": (1, 0), "middle left": (-1, 0)}  # fmt: skip
     placed: list[tuple[float, float, float]] = []
@@ -118,6 +121,7 @@ def label_positions(x: pd.Series, y: pd.Series, names: pd.Series) -> list[str]:
             cx, cy = px + dx * (half + 0.02), py + dy
             clash = sum(abs(cx - ox) < half + oh and abs(cy - oy) < 0.055 for ox, oy, oh in placed)
             clash += sum(abs(cx - ox) < half + 0.01 and abs(cy - oy) < 0.035 for ox, oy in points)
+            clash += 0.4 * (abs(cx - down_line) < half) + 0.4 * (abs(cy - over_line) < 0.025)
             clash += 2 * (cx - half < -0.12 or cx + half > 1.12)
             if best is None or clash < best[0]:
                 best = (clash, side, (cx, cy, half))
@@ -126,8 +130,13 @@ def label_positions(x: pd.Series, y: pd.Series, names: pd.Series) -> list[str]:
     return chosen
 
 
-def scatter(table: pd.DataFrame, x: str, y: str, across: Measure, up: Measure) -> go.Figure:
+def scatter(
+    table: pd.DataFrame, england: pd.Series, x: str, y: str, across: Measure, up: Measure
+) -> go.Figure:
+    """One dot for each service, with dashed lines at the England figures."""
     xs, ys = scaled(table[x], across), scaled(table[y], up)
+    england_x = england[x] * 100 if across.unit == "%" else england[x]
+    england_y = england[y] * 100 if up.unit == "%" else england[y]
     hover = [
         f"<b>{row.service}</b><br>{across.label}: {show(row_x, across.unit)}"
         f"<br>{up.label}: {show(row_y, up.unit)}<br>Rural: {show(row.share_rural, '%')}"
@@ -141,15 +150,42 @@ def scatter(table: pd.DataFrame, x: str, y: str, across: Measure, up: Measure) -
             y=ys,
             mode="markers+text",
             text=table["service"],
-            textposition=label_positions(xs, ys, table["service"]),
+            textposition=label_positions(xs, ys, table["service"], england_x, england_y),
             marker={"size": 12, "color": BLUE, "line": {"color": "white", "width": 2}},
             customdata=hover,
             hovertemplate="%{customdata}<extra></extra>",
             cliponaxis=False,
         )
     )
-    base_layout(fig, 480)
-    for update, values, measure in ((fig.update_xaxes, xs, across), (fig.update_yaxes, ys, up)):
+    base_layout(fig, 500)
+    fig.update_layout(margin={"t": 28, "r": 76})
+    line = {"color": "#999999", "width": 1.2, "dash": "dash"}
+    label = {"showarrow": False, "font": {"color": MUTED, "size": 12}}
+    fig.add_vline(x=england_x, line=line, layer="below")
+    fig.add_hline(y=england_y, line=line, layer="below")
+    # The names sit outside the plot, where they cannot cover a service.
+    fig.add_annotation(
+        label,
+        x=england_x,
+        y=1,
+        yref="paper",
+        yanchor="bottom",
+        text=f"England {show(england[x], across.unit)}",
+    )
+    fig.add_annotation(
+        label,
+        x=1,
+        y=england_y,
+        xref="paper",
+        xanchor="left",
+        xshift=4,
+        align="left",
+        text=f"England<br>{show(england[y], up.unit)}",
+    )
+    for update, values, measure in (
+        (fig.update_xaxes, pd.concat([xs, pd.Series([england_x])]), across),
+        (fig.update_yaxes, pd.concat([ys, pd.Series([england_y])]), up),
+    ):
         pad = 0.14 * ((values.max() - values.min()) or 1)
         update(
             title=measure.label,

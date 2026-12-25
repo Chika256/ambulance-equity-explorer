@@ -3,7 +3,8 @@ from pathlib import Path
 import pytest
 from streamlit.testing.v1 import AppTest
 
-from measures import CLINICAL, RESPONSE, reliable, service_table
+import charts
+from measures import CLINICAL, CONTEXT, DEPRIVATION, RESPONSE, reliable, service_table, show
 
 ROOT = Path(__file__).parent.parent
 MAIN_PAGE = "views/ambulance.py"
@@ -43,6 +44,23 @@ def test_every_area_characteristic_can_be_chosen():
     for option in page.selectbox[3].options:
         page.selectbox[3].select(option).run()
         assert not page.exception
+
+
+def test_england_lines_sit_at_the_england_figures_for_every_pair():
+    table, patients, groups = service_table()
+    england = table.loc["ENG"]
+    for up, outcome in (RESPONSE | CLINICAL).items():
+        points = reliable(table.drop("ENG"), patients, up)
+        for across, area in (groups | DEPRIVATION | CONTEXT).items():
+            fig = charts.scatter(points, england, across, up, area, outcome)
+            down, over = fig.layout.shapes
+            assert down.x0 == down.x1 == england[across] * (100 if area.unit == "%" else 1)
+            assert over.y0 == over.y1 == england[up] * (100 if outcome.unit == "%" else 1)
+            assert fig.layout.xaxis.range[0] < down.x0 < fig.layout.xaxis.range[1]
+            assert fig.layout.yaxis.range[0] < over.y0 < fig.layout.yaxis.range[1]
+            names = " ".join(a.text for a in fig.layout.annotations)
+            assert show(england[across], area.unit) in names
+            assert show(england[up], outcome.unit) in names
 
 
 def test_figures_from_very_few_patients_are_left_out():

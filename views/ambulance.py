@@ -97,7 +97,8 @@ if len(relevant):
 st.header("Do results differ by type of area?")
 st.markdown(
     "Each dot is one ambulance service. Further right means more of the area characteristic you "
-    "pick, and further up means a higher result. For response times, higher means slower."
+    "pick, and further up means a higher result. For response times, higher means slower. The "
+    "dashed lines mark the figure for England as a whole."
 )
 area_options = groups | DEPRIVATION | CONTEXT
 choose_x, choose_y = st.columns(2)
@@ -111,7 +112,7 @@ up = choose_y.selectbox("Outcome", list(outcomes), format_func=lambda k: outcome
 points = reliable(services, patients, up)
 plot, caveat = st.columns([2, 1])
 plot.plotly_chart(
-    charts.scatter(points, across, up, area_options[across], outcomes[up]),
+    charts.scatter(points, table.loc["ENG"], across, up, area_options[across], outcomes[up]),
     config=CONFIG,
     key="scatter",
 )
@@ -121,6 +122,8 @@ caveat.markdown(
 
 - Each dot is a whole ambulance service, covering {services["people_2022"].min():,.0f} to
   {services["people_2022"].max():,.0f} people. It says nothing about who was treated, or how.
+- The England lines are only for comparison. Which side of a line a service falls on does not
+  explain why it is faster or slower.
 - Eleven dots cannot separate one explanation from another. No trend line or significance test
   is shown for that reason.
 - **Rurality:** longer distances can mean longer drives.
