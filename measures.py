@@ -105,6 +105,21 @@ def reliable(table: pd.DataFrame, patients: pd.DataFrame, key: str) -> pd.DataFr
     return table[patients[key].reindex(table.index) >= FEW_PATIENTS]
 
 
+def unrecorded_sentence(missing: pd.Series, area: str) -> str:
+    """Say in words how often ethnic group is not recorded in one area."""
+
+    def one_in(share: float) -> str:
+        return f"**{100 * share:.1f}% of A&E visits** (about 1 in {1 / share:.0f})"
+
+    if area == "England":
+        return f"Across England, {one_in(missing[area])} have no ethnic group recorded."
+    place = area if area == "London" else f"the {area}"
+    return (
+        f"In {place}, {one_in(missing[area])} have no ethnic group recorded. "
+        f"The figure for England is {100 * missing['England']:.1f}%."
+    )
+
+
 def ae_unrecorded(shares: pd.DataFrame) -> pd.Series:
     """Share of A&E attendances with no ethnic group recorded, by area."""
     missing = shares[

@@ -4,7 +4,17 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 import charts
-from measures import CLINICAL, CONTEXT, DEPRIVATION, RESPONSE, reliable, service_table, show
+from measures import (
+    CLINICAL,
+    CONTEXT,
+    DEPRIVATION,
+    RESPONSE,
+    ae_unrecorded,
+    read,
+    reliable,
+    service_table,
+    show,
+)
 
 ROOT = Path(__file__).parent.parent
 MAIN_PAGE = "views/ambulance.py"
@@ -73,6 +83,20 @@ def test_known_break_is_named_under_the_trend():
     page = open_page()
     page.selectbox[1].set_value("RRU").run()
     assert any("No London response times" in c.value for c in page.caption)
+
+
+def test_unrecorded_chart_says_in_words_what_the_chosen_bar_means():
+    missing = ae_unrecorded(read("ae_shares"))
+    page = open_page(AE_PAGE)
+    for area in missing.index:
+        page.selectbox[0].set_value(area).run()
+        text = " ".join(m.value for m in page.markdown)
+        assert f"{100 * missing[area]:.1f}% of A&E visits" in text
+        bar = charts.unrecorded(missing, area).data[0]
+        colours = dict(zip(bar.y, bar.marker.color, strict=True))
+        assert colours[charts.ENGLAND if area == "England" else area] == charts.BLUE
+        assert list(colours.values()).count(charts.BLUE) == 1
+        assert area == "England" or colours[charts.ENGLAND] == charts.DARK
 
 
 def test_ae_page_leads_with_missing_ethnicity_and_keeps_tables_apart():

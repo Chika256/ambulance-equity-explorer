@@ -6,6 +6,8 @@ import plotly.graph_objects as go
 from measures import Measure, show
 
 BLUE, ORANGE, GREY = "#257de0", "#f47230", "#b8b8b8"
+DARK = "#6b6b6b"  # the England figure, when it stands among grey bars
+ENGLAND = "England (all regions)"
 INK, MUTED, GRID = "#191919", "#666666", "#e7e7e7"
 BLUES = [[0, "#dceafb"], [0.5, "#79b0ee"], [1, "#0f4c96"]]
 
@@ -211,6 +213,20 @@ def bars(names: list[str], values: list[float], text: list[str], muted: set[str]
     fig.update_xaxes(range=[0, 1.2 * max(values)], showticklabels=False, showgrid=False)
     fig.update_yaxes(autorange="reversed", showgrid=False, tickfont_color=INK)
     fig.update_layout(bargap=0.35)
+    return fig
+
+
+def unrecorded(missing: pd.Series, area: str) -> go.Figure:
+    """Every region, highest first: the chosen area in blue and England in dark grey."""
+    ranked = missing.sort_values(ascending=False).rename({"England": ENGLAND})
+    chosen = ENGLAND if area == "England" else area
+    fig = shares(list(ranked.index), list(ranked), set(ranked.index) - {chosen})
+    if chosen != ENGLAND:
+        colours = [
+            DARK if name == ENGLAND else colour
+            for name, colour in zip(ranked.index, fig.data[0].marker.color, strict=True)
+        ]
+        fig.update_traces(marker_color=colours)
     return fig
 
 

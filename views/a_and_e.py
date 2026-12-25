@@ -3,7 +3,7 @@
 import streamlit as st
 
 import charts
-from measures import ae_unrecorded, read
+from measures import ae_unrecorded, read, unrecorded_sentence
 
 CONFIG = {"displayModeBar": False}
 UNRECORDED = {"Not Stated", "Unknown"}
@@ -39,14 +39,17 @@ left.plotly_chart(
     key="groups",
 )
 left.caption(f"{by_group['attendances'].iloc[0]:,.0f} attendances. Grey: no ethnic group recorded.")
-right.subheader("Where is ethnic group missing most?")
-ranked = missing.sort_values(ascending=False)
+right.subheader("How often is ethnic group not recorded?")
+right.markdown(unrecorded_sentence(missing, area))
 right.plotly_chart(
-    charts.shares(list(ranked.index), list(ranked), set(ranked.index) - {area}),
+    charts.unrecorded(missing, area),
     config=CONFIG,
     key="missing",
 )
-right.caption("Not stated and unknown together. The chosen area is in blue.")
+right.caption(
+    "Counts visits marked Not Stated or Unknown. A higher figure means less complete records, not "
+    "worse care. Blue is the area you picked."
+)
 
 st.header("Why do people go to A&E?")
 st.markdown("The main problem recorded for each visit, as a share of all visits.")
